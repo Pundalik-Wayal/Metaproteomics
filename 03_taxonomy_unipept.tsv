@@ -1,0 +1,879 @@
+peptide	cutoff_used	taxon_id	taxon_name	taxon_rank	domain_id	domain_name	realm_id	realm_name	kingdom_id	kingdom_name	subkingdom_id	subkingdom_name	superphylum_id	superphylum_name	phylum_id	phylum_name	subphylum_id	subphylum_name	superclass_id	superclass_name	class_id	class_name	subclass_id	subclass_name	superorder_id	superorder_name	order_id	order_name	suborder_id	suborder_name	infraorder_id	infraorder_name	superfamily_id	superfamily_name	family_id	family_name	subfamily_id	subfamily_name	tribe_id	tribe_name	subtribe_id	subtribe_name	genus_id	genus_name	subgenus_id	subgenus_name	species_group_id	species_group_name	species_subgroup_id	species_subgroup_name	species_id	species_name	subspecies_id	subspecies_name	strain_id	strain_name	varietas_id	varietas_name	forma_id	forma_name
+VGATTEIEMK	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+DIESMQVLK	False	1	root	no rank																																																								
+DLDLMGSSLK	False	1123000	Propionigenium maris DSM 9537	strain	2.0	Bacteria			3384189.0	Fusobacteriati					32066.0	Fusobacteriota					203490.0	Fusobacteriia					203491.0	Fusobacteriales							203492.0	Fusobacteriaceae							2332.0	Propionigenium							45622.0	Propionigenium maris			1123000.0	Propionigenium maris DSM 9537				
+NPATGESFKK	False	666509	Planktomarina temperata RCA23	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae							1284657.0	Planktomarina							1284658.0	Planktomarina temperata			666509.0	Planktomarina temperata RCA23				
+MSSIEERVK	False	1	root	no rank																																																								
+MKEGAEAKAK	False	2	Bacteria	domain	2.0	Bacteria																																																						
+ADGNITSSTEANK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+GMRMAGQMGNVR	False	976	Bacteroidota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota																																												
+GVEMVMPGDNVK	False	1	root	no rank																																																								
+VMARLER	False	1	root	no rank																																																								
+DKGSIGSVK	False	61221	Varanus komodoensis	species	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	8504.0	Lepidosauria					8509.0	Squamata			8548.0	Anguimorpha	1329920.0	Varanoidea	8555.0	Varanidae							8556.0	Varanus							61221.0	Varanus komodoensis								
+NSIIELMK	False	1	root	no rank																																																								
+EGDVVLFGK	False	1	root	no rank																																																								
+VVDVFAEGK	False	1229268	Salinibacillus xinjiangensis	species	2.0	Bacteria			1783272.0	Bacillati					1239.0	Bacillota					91061.0	Bacilli					1385.0	Bacillales							186817.0	Bacillaceae							320933.0	Salinibacillus							1229268.0	Salinibacillus xinjiangensis								
+NSILELMK	False	1	root	no rank																																																								
+NEFVLVDK	False	1	root	no rank																																																								
+TPPPPTPEK	False	1	root	no rank																																																								
+EDTTNGIQDVR	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+AIGSTGQCQDPGR	False	1	root	no rank																																																								
+ELGYDMVGGAYR	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+VIDNMPETR	False	52959	Polaribacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae							52959.0	Polaribacter																
+LEADGGVDR	False	1	root	no rank																																																								
+GTTNGTSTDFNGK	False	49546	Flavobacteriaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae																								
+MPTIQQLIR	False	1	root	no rank																																																								
+GVFRRDTHK	False	1	root	no rank																																																								
+EDAANRKLAK	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+RLEMAKEK	False	1	root	no rank																																																								
+FQAWIDLK	False	1	root	no rank																																																								
+GIEKSMISR	False	3379134	Pseudomonadati	kingdom	2.0	Bacteria			3379134.0	Pseudomonadati																																																		
+HQIVEAPAR	False	1	root	no rank																																																								
+IGFFNPVAR	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+LGFFNPVAR	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+LQREGVYR	False	1	root	no rank																																																								
+YVPVTGQTR	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+SSTAVSFHR	False	32201	Carya illinoinensis	species	2759.0	Eukaryota			33090.0	Viridiplantae					35493.0	Streptophyta	131221.0	Streptophytina			3398.0	Magnoliopsida					3502.0	Fagales							16714.0	Juglandaceae							13402.0	Carya							32201.0	Carya illinoinensis								
+MRTEADLR	False	1	root	no rank																																																								
+EGADTDRVK	False	1202962	Moritella marina ATCC 15381	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria					135622.0	Alteromonadales							267891.0	Moritellaceae							58050.0	Moritella							90736.0	Moritella marina			1202962.0	Moritella marina ATCC 15381				
+VAVVCEDAK	False	1	root	no rank																																																								
+VDDALNSTR	False	3075	Auxenochlorella protothecoides	species	2759.0	Eukaryota			33090.0	Viridiplantae					3041.0	Chlorophyta					75966.0	Trebouxiophyceae					35460.0	Chlorellales							35461.0	Chlorellaceae							191392.0	Auxenochlorella							3075.0	Auxenochlorella protothecoides								
+LTNDATNNK	False	52959	Polaribacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae							52959.0	Polaribacter																
+NEILEMNK	False	1	root	no rank																																																								
+HAGHGQQQK	False	314293	Simiiformes	infraorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes																												
+NPATGESFK	False	666509	Planktomarina temperata RCA23	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae							1284657.0	Planktomarina							1284658.0	Planktomarina temperata			666509.0	Planktomarina temperata RCA23				
+EMTSTEGLAGSAK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+HGDNEWGDIVR	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+GTTNGTETDFNGK	False	52959	Polaribacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae							52959.0	Polaribacter																
+CFQWQRNMR	False	314295	Hominoidea	superfamily	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes	314295.0	Hominoidea																										
+NTTWTMSR	False	1	root	no rank																																																								
+EVTTDEYR	False	2	Bacteria	domain	2.0	Bacteria																																																						
+VAATLGTTQEK	False	1	root	no rank																																																								
+MVRQISHK	False	1	root	no rank																																																								
+IDEIRNVR	False	1	root	no rank																																																								
+VLNEAAVNGK	False	200644	Flavobacteriales	order	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales																																
+VLANVEAGNK	False	52959	Polaribacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae							52959.0	Polaribacter																
+EIENILQR	False	1	root	no rank																																																								
+QLTKSNAPR	False	8287	Sarcopterygii	superclass	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii																																								
+ATDQMKEAK	False	1	root	no rank																																																								
+MESLNVNAK	False	1	root	no rank																																																								
+AADNDQFIK	False	5884	Paramecium	genus	2759.0	Eukaryota									5878.0	Ciliophora	431838.0	Intramacronucleata			6020.0	Oligohymenophorea					33825.0	Peniculida							340080.0	Parameciidae							5884.0	Paramecium																
+GTGNMELQLR	False	51714	Volvox africanus	species	2759.0	Eukaryota			33090.0	Viridiplantae					3041.0	Chlorophyta					3166.0	Chlorophyceae					3042.0	Chlamydomonadales							3065.0	Volvocaceae							3066.0	Volvox							51714.0	Volvox africanus								
+APPGMVGQAYK	False	666509	Planktomarina temperata RCA23	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae							1284657.0	Planktomarina							1284658.0	Planktomarina temperata			666509.0	Planktomarina temperata RCA23				
+YVMITHGEGK	False	1	root	no rank																																																								
+DGDNMLAEGVYSK	False	666509	Planktomarina temperata RCA23	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae							1284657.0	Planktomarina							1284658.0	Planktomarina temperata			666509.0	Planktomarina temperata RCA23				
+QQVGETTSDYDR	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+YIQDMGDDK	False	1125411	Candidatus Pseudothioglobus singularis PS1	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria													3399801.0	Candidatus Pseudothioglobaceae							2841677.0	Candidatus Pseudothioglobus							1427364.0	Candidatus Pseudothioglobus singularis			1125411.0	Candidatus Pseudothioglobus singularis PS1				
+YTDEQVVR	False	1	root	no rank																																																								
+YYDDESTPAR	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+VVNIGNAGSGQR	False	314261	Candidatus Pelagibacter ubique HTCC1002	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter							198252.0	Candidatus Pelagibacter communis			314261.0	Candidatus Pelagibacter ubique HTCC1002				
+TTGDIQVEGR	False	666509	Planktomarina temperata RCA23	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae							1284657.0	Planktomarina							1284658.0	Planktomarina temperata			666509.0	Planktomarina temperata RCA23				
+LLDQMETPL	False	1	root	no rank																																																								
+VGYQVDGDTK	False	52959	Polaribacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae							52959.0	Polaribacter																
+STTELTSSEQVK	False	314261	Candidatus Pelagibacter ubique HTCC1002	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter							198252.0	Candidatus Pelagibacter communis			314261.0	Candidatus Pelagibacter ubique HTCC1002				
+SQYEALVETNR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+FGCGYEQGAK	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+TQIEATSSDYDK	False	1125411	Candidatus Pseudothioglobus singularis PS1	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria													3399801.0	Candidatus Pseudothioglobaceae							2841677.0	Candidatus Pseudothioglobus							1427364.0	Candidatus Pseudothioglobus singularis			1125411.0	Candidatus Pseudothioglobus singularis PS1				
+YVASGMNPMDLK	False	1	root	no rank																																																								
+YVTAGMNPMDVK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+GAFTEEEAEK	False	976	Bacteroidota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota																																												
+QLVEADINGLRR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+QLVEADLNGLRR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+LTVPAINVNDSVTK	False	1	root	no rank																																																								
+EAKDIVDSAPKAVK	False	2	Bacteria	domain	2.0	Bacteria																																																						
+ATGAVVQYSGSR	False	666509	Planktomarina temperata RCA23	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae							1284657.0	Planktomarina							1284658.0	Planktomarina temperata			666509.0	Planktomarina temperata RCA23				
+VKVMAMVTER	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+GMDITITTTAR	False	1	root	no rank																																																								
+IRLEGHADER	False	1	root	no rank																																																								
+YSSQLSQVQR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+FQLFGSPSGQK	False	9443	Primates	order	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates																																
+GLEMAKEK	False	1	root	no rank																																																								
+ATDVMIAGK	False	1	root	no rank																																																								
+ATDVMLAGK	False	1	root	no rank																																																								
+ESKMADLK	False	1	root	no rank																																																								
+RSSDLTSR	False	1	root	no rank																																																								
+WSLNVMR	False	1	root	no rank																																																								
+FPQVSGMR	False	1	root	no rank																																																								
+NTTETLSR	False	1	root	no rank																																																								
+LGYGDPTAK	False	198252	Candidatus Pelagibacter communis	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter							198252.0	Candidatus Pelagibacter communis								
+ADYDLAVQK	False	1	root	no rank																																																								
+LVNAEADYK	False	3379134	Pseudomonadati	kingdom	2.0	Bacteria			3379134.0	Pseudomonadati																																																		
+SGTHGIGHTR	False	2	Bacteria	domain	2.0	Bacteria																																																						
+FMRSEER	False	1	root	no rank																																																								
+LSTADYER	False	1	root	no rank																																																								
+EGVSKEEAEEVK	False	1	root	no rank																																																								
+CMPTFQFFKK	False	2759	Eukaryota	domain	2759.0	Eukaryota																																																						
+VLREMTSTEGLAGSAK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+TEAEMLRTPNFGRK	False	28211	Alphaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria																																						
+EPISVSSQQMLKFR	False	9895	Bovidae	family	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314145.0	Laurasiatheria	91561.0	Artiodactyla	9845.0	Ruminantia	35500.0	Pecora			9895.0	Bovidae																								
+GRNPQTGAEIQIK	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+VEADLVENGK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+IIENSEVNR	False	1	root	no rank																																																								
+QEAAGIVDQANK	False	1	root	no rank																																																								
+VVTINDGSPGER	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+NTTWTITR	False	1	root	no rank																																																								
+LGYGDPTAAK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+QVNFTDLR	False	1	root	no rank																																																								
+VISNAEGFR	False	2	Bacteria	domain	2.0	Bacteria																																																						
+EAAPKAEAEEAK	False	1	root	no rank																																																								
+NDIMVQSQQYK	False	1	root	no rank																																																								
+AQIEETTSDYDK	False	2	Bacteria	domain	2.0	Bacteria																																																						
+HRAAREGR	False	1	root	no rank																																																								
+TAGTFASVAK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+VHLTPEEK	False	1	root	no rank																																																								
+AQYDDIASRSR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+LVEYEGGGEESR	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+LVEYEGGADESR	False	666509	Planktomarina temperata RCA23	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae							1284657.0	Planktomarina							1284658.0	Planktomarina temperata			666509.0	Planktomarina temperata RCA23				
+LVEYEGGGDETR	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+SASFENMSGGGGGK	False	28211	Alphaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria																																						
+LVAAGMNPMDLK	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+TGEQIQIGASQK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+LEGNNAELGSKK	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+KGALTQEQADAK	False	1	root	no rank																																																								
+EGVAKDEAEALK	False	3379134	Pseudomonadati	kingdom	2.0	Bacteria			3379134.0	Pseudomonadati																																																		
+IIGGDPMAATQLNHGR	False	28211	Alphaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria																																						
+ILGGDPMAATQLNHGR	False	28211	Alphaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria																																						
+IIGGEPMGATQLNHGR	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+EAMEEQGVLEKFLK	False	9823	Sus scrofa	species	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314145.0	Laurasiatheria	91561.0	Artiodactyla	35497.0	Suina					9821.0	Suidae							9822.0	Sus							9823.0	Sus scrofa								
+SSANVGNAYNEVK	False	1898749	Candidatus Nitrosomarinus catalinensis	species	2157.0	Archaea			1783275.0	Thermoproteati					651137.0	Nitrososphaerota					1643678.0	Nitrososphaeria					31932.0	Nitrosopumilales							338190.0	Nitrosopumilaceae							1993653.0	Candidatus Nitrosomarinus							1898749.0	Candidatus Nitrosomarinus catalinensis								
+DNPAMTRGRYR	False	33208	Metazoa	kingdom	2759.0	Eukaryota			33208.0	Metazoa																																																		
+VLTGCSGAEFGVR	False	32011	Methylophilaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28216.0	Betaproteobacteria					32003.0	Nitrosomonadales							32011.0	Methylophilaceae																								
+MVRNPATGESFK	False	666509	Planktomarina temperata RCA23	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae							1284657.0	Planktomarina							1284658.0	Planktomarina temperata			666509.0	Planktomarina temperata RCA23				
+VTSDEESGQTIIK	False	28211	Alphaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria																																						
+NPQTGATIQIK	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+EAKELVDAAPK	False	1	root	no rank																																																								
+VKANNIELNR	False	1	root	no rank																																																								
+QKVGQAAAEIR	False	3379134	Pseudomonadati	kingdom	2.0	Bacteria			3379134.0	Pseudomonadati																																																		
+AISGNPPTAAQIK	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+YLGYLEQLLR	False	9895	Bovidae	family	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314145.0	Laurasiatheria	91561.0	Artiodactyla	9845.0	Ruminantia	35500.0	Pecora			9895.0	Bovidae																								
+QLPGGEIQPAMK	False	28211	Alphaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria																																						
+AFYLTFDNK	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+DFPGLGTGAQR	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+RPASNADPYK	False	1	root	no rank																																																								
+GDIQTIADASK	False	1125411	Candidatus Pseudothioglobus singularis PS1	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria													3399801.0	Candidatus Pseudothioglobaceae							2841677.0	Candidatus Pseudothioglobus							1427364.0	Candidatus Pseudothioglobus singularis			1125411.0	Candidatus Pseudothioglobus singularis PS1				
+ISADESVEYAK	False	651137	Nitrososphaerota	phylum	2157.0	Archaea			1783275.0	Thermoproteati					651137.0	Nitrososphaerota																																												
+KYEEEVVCR	False	314293	Simiiformes	infraorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes																												
+AAGADVVDFVR	False	1	root	no rank																																																								
+QAALDAFQQK	False	1	root	no rank																																																								
+CPKCEGKIK	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+HALAYAIDR	False	2	Bacteria	domain	2.0	Bacteria																																																						
+AEVPKEEAPK	False	324768	Metabacillus idriensis	species	2.0	Bacteria			1783272.0	Bacillati					1239.0	Bacillota					91061.0	Bacilli					1385.0	Bacillales							186817.0	Bacillaceae							2675233.0	Metabacillus							324768.0	Metabacillus idriensis								
+VADAPDAPTLK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+IVANDAPAAAQIK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+MQIFVKTLTGK	True	1	root	no rank																																																								
+LTLKFICTTGK	False	1	root	no rank																																																								
+NVRGELPLEVR	False	49546	Flavobacteriaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae																								
+LDPAASGGSFGGR	False	313594	Polaribacter irgensii 23-P	strain	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae							52959.0	Polaribacter							531.0	Polaribacter irgensii			313594.0	Polaribacter irgensii 23-P				
+ANVEAFEAR	False	2	Bacteria	domain	2.0	Bacteria																																																						
+GLMPNPKVR	False	1010633	Digitaria exilis	species	2759.0	Eukaryota			33090.0	Viridiplantae					35493.0	Streptophyta	131221.0	Streptophytina			3398.0	Magnoliopsida	1437197.0	Petrosaviidae			38820.0	Poales							4479.0	Poaceae	147369.0	Panicoideae	147428.0	Paniceae	1293360.0	Anthephorinae	66017.0	Digitaria							1010633.0	Digitaria exilis								
+GIVDSAPAAVK	False	2	Bacteria	domain	2.0	Bacteria																																																						
+GLVESAPAAVK	False	84642	Aeromonadaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria					135624.0	Aeromonadales							84642.0	Aeromonadaceae																								
+ESNLTNAISGK	False	102	Polaribacter glomeratus	species	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae							52959.0	Polaribacter							102.0	Polaribacter glomeratus								
+ESNITNAISGK	False	102	Polaribacter glomeratus	species	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae							52959.0	Polaribacter							102.0	Polaribacter glomeratus								
+KGMVAAWSQR	False	314295	Hominoidea	superfamily	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes	314295.0	Hominoidea																										
+AADGHTMHFDVITGEK	False	338190	Nitrosopumilaceae	family	2157.0	Archaea			1783275.0	Thermoproteati					651137.0	Nitrososphaerota					1643678.0	Nitrososphaeria					31932.0	Nitrosopumilales							338190.0	Nitrosopumilaceae																								
+VTMEVTQGQK	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+SRGRGGGGGGFR	False	33208	Metazoa	kingdom	2759.0	Eukaryota			33208.0	Metazoa																																																		
+ADEVVAAYDSGR	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+FRSEGAEEAEK	False	1125411	Candidatus Pseudothioglobus singularis PS1	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria													3399801.0	Candidatus Pseudothioglobaceae							2841677.0	Candidatus Pseudothioglobus							1427364.0	Candidatus Pseudothioglobus singularis			1125411.0	Candidatus Pseudothioglobus singularis PS1				
+AAFQIMGDWAK	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+TFIEVTHEANAR	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+VGNEGVITVEENK	False	1	root	no rank																																																								
+TAVGQNEVEGDLR	False	1	root	no rank																																																								
+LVIGDDACDPK	False	28211	Alphaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria																																						
+AALDAFQQK	False	83612	Psychroflexus	genus	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae							83612.0	Psychroflexus																
+KSDNASITR	False	976	Bacteroidota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota																																												
+GSQTVSVWK	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+MGDVEKGKK	False	1	root	no rank																																																								
+NVGPNTPLEIAR	False	1	root	no rank																																																								
+EGVFREMRLK	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+IVADHLGIDEAK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+KKYEEEVSLR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+SFEADPGSIR	False	338190	Nitrosopumilaceae	family	2157.0	Archaea			1783275.0	Thermoproteati					651137.0	Nitrososphaerota					1643678.0	Nitrososphaeria					31932.0	Nitrosopumilales							338190.0	Nitrosopumilaceae																								
+YIETDPANR	False	89593	Craniata	subphylum	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata																																										
+ANNMTFEPVVFVK	False	1336806	Reinekea forsetii	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria					135619.0	Oceanospirillales							255527.0	Saccharospirillaceae							230494.0	Reinekea							1336806.0	Reinekea forsetii								
+VRLEGHADERGTR	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+ALEHGNVLLTGDEK	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+FLNDRLANYLEK	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+SPKFSSQTKDK	False	111831	Defluviicoccus vanus	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204441.0	Rhodospirillales							41295.0	Rhodospirillaceae							111830.0	Defluviicoccus							111831.0	Defluviicoccus vanus								
+DLFVHHSEIR	False	1	root	no rank																																																								
+FPKAEFAEVSK	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+TGSSGAKEMKLK	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+LAAHPPFASWR	False	1	root	no rank																																																								
+SFGSIPGSMNKK	False	198252	Candidatus Pelagibacter communis	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter							198252.0	Candidatus Pelagibacter communis								
+TSHPFYTGKSK	False	2	Bacteria	domain	2.0	Bacteria																																																						
+GTQLSNGMFGIK	False	49546	Flavobacteriaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae																								
+VNAEYVEKATNGEVK	False	2056700	Cysteiniphilum litorale	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria					72273.0	Thiotrichales							2056687.0	Fastidiosibacteraceae							2056696.0	Cysteiniphilum							2056700.0	Cysteiniphilum litorale								
+IGLGGRGGSGGSYGRGSR	False	314295	Hominoidea	superfamily	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes	314295.0	Hominoidea																										
+GLTEEVMLDAVK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+SLINNMIEGVSK	False	2	Bacteria	domain	2.0	Bacteria																																																						
+VAVFTQGENVEK	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+LLEMMEKGELK	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+STTELTSSEQVKALCDGK	False	314261	Candidatus Pelagibacter ubique HTCC1002	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter							198252.0	Candidatus Pelagibacter communis			314261.0	Candidatus Pelagibacter ubique HTCC1002				
+NGISACTNIGTTTELNMR	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+VYMQPASEGTGVIAGGPMR	False	1	root	no rank																																																								
+ELELVGVGYR	False	1	root	no rank																																																								
+INQDIPIGHK	False	1125411	Candidatus Pseudothioglobus singularis PS1	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria													3399801.0	Candidatus Pseudothioglobaceae							2841677.0	Candidatus Pseudothioglobus							1427364.0	Candidatus Pseudothioglobus singularis			1125411.0	Candidatus Pseudothioglobus singularis PS1				
+VAVVAGYGDVGK	False	1	root	no rank																																																								
+RETSMNIKR	False	1	root	no rank																																																								
+VEFVVTQGQK	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+WADETGGSFR	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+NYTDNELEK	False	1	root	no rank																																																								
+CDYDVDKAQR	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+HGDNDWGDVVR	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+QIVENAGEEGSVVVDK	False	1	root	no rank																																																								
+VKSVAITYTNNDYGK	False	28211	Alphaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria																																						
+ASIAKNVMDVANGPGTK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+ASLAKNVMDVANGPGTK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+LEKGQSIDDMIPAQK	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+ARVVWCAVGEQELR	False	314295	Hominoidea	superfamily	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes	314295.0	Hominoidea																										
+VMKYLLMNQPNYK	False	198252	Candidatus Pelagibacter communis	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter							198252.0	Candidatus Pelagibacter communis								
+EGLKNVTAGANPMDLK	False	1	root	no rank																																																								
+TPERIMESPVTIER	False	49546	Flavobacteriaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae																								
+KPPMDEKSLEEARK	False	207598	Homininae	subfamily	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes	314295.0	Hominoidea	9604.0	Hominidae	207598.0	Homininae																						
+ALGYAVSEVK	False	976	Bacteroidota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota																																												
+AAVKYIEDK	False	1	root	no rank																																																								
+VKMSTLETK	False	3064525	Paenibacillus lacisoli	species	2.0	Bacteria			1783272.0	Bacillati					1239.0	Bacillota					91061.0	Bacilli					1385.0	Bacillales							186822.0	Paenibacillaceae							44249.0	Paenibacillus							3064525.0	Paenibacillus lacisoli								
+AKTSTRSSAK	False	314293	Simiiformes	infraorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes																												
+VAEHVLSGDFTR	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+ENAEQSRAAINK	False	314293	Simiiformes	infraorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes																												
+CETVAAARPVTR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+DYDYNPEKAK	False	2	Bacteria	domain	2.0	Bacteria																																																						
+MQGLTDDFTAK	False	28211	Alphaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria																																						
+TDTNPFFVKMK	False	1	root	no rank																																																								
+ADSTCIDAAAATAAAER	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+GDSTCIDAGAATAVAER	False	666509	Planktomarina temperata RCA23	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae							1284657.0	Planktomarina							1284658.0	Planktomarina temperata			666509.0	Planktomarina temperata RCA23				
+MGEDVIAVGTVCNGDK	False	1470561	Boseongicola aestuarii	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae							1648497.0	Boseongicola							1470561.0	Boseongicola aestuarii								
+NPACAKNFTTPDSGGK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+ENDEVEFDLQDGKK	False	49546	Flavobacteriaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae																								
+TKDITGGLPR	False	1	root	no rank																																																								
+DNVGVVVIDK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+EGDQVEFDLQEGNK	False	49546	Flavobacteriaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae																								
+CDVYTTDASGLASTR	False	28211	Alphaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria																																						
+DTAKTTCTGVEMFR	False	3379134	Pseudomonadati	kingdom	2.0	Bacteria			3379134.0	Pseudomonadati																																																		
+ALGYAVSSIK	False	976	Bacteroidota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota																																												
+ALGYSVQSIK	False	976	Bacteroidota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota																																												
+ALGYSVQSLK	False	976	Bacteroidota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota																																												
+GRQYLIMGK	False	1	root	no rank																																																								
+TLEESARFR	False	1703339	Croceicoccus mobilis	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204457.0	Sphingomonadales							335929.0	Erythrobacteraceae							1295327.0	Croceicoccus							1703339.0	Croceicoccus mobilis								
+IVSWGGAYQK	False	28211	Alphaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria																																						
+YVACQRRR	False	1	root	no rank																																																								
+ADEKKFWGK	False	35500	Pecora	infraorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314145.0	Laurasiatheria	91561.0	Artiodactyla	9845.0	Ruminantia	35500.0	Pecora																												
+LRDSQLGNEK	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+DMVEGVPATIK	False	1	root	no rank																																																								
+DLGSAAIVEER	False	2223	Methanothrix soehngenii	species	2157.0	Archaea			3366610.0	Methanobacteriati					28890.0	Methanobacteriota					224756.0	Methanomicrobia					2905377.0	Methanotrichales							143067.0	Methanotrichaceae							2222.0	Methanothrix							2223.0	Methanothrix soehngenii								
+DSGELIPMAVK	False	28211	Alphaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria																																						
+NTTDAVAAQLR	False	1	root	no rank																																																								
+GIRDNERSGR	False	89593	Craniata	subphylum	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata																																										
+KYLQETYSK	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+EGLKAVAAGMNPMDIK	False	1	root	no rank																																																								
+QIVTNAGDEASVVVDK	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+TGNAGSRLACGVIGIAQ	False	33208	Metazoa	kingdom	2759.0	Eukaryota			33208.0	Metazoa																																																		
+VLDIVDPTEK	False	2301193	Balneatrichaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria					135619.0	Oceanospirillales							2301193.0	Balneatrichaceae																								
+DVFVHVSAVR	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+DGLTPSQIGIK	False	651137	Nitrososphaerota	phylum	2157.0	Archaea			1783275.0	Thermoproteati					651137.0	Nitrososphaerota																																												
+LVTGAGFNTVEAAK	False	28211	Alphaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria																																						
+FKHLKTEAEMK	False	89593	Craniata	subphylum	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata																																										
+VDGVRVVNMK	False	1	root	no rank																																																								
+GPIGAARVGYR	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+KFHELVTSR	False	1	root	no rank																																																								
+NKTDPSLITK	False	54128	Trichogramma kaykai	species	2759.0	Eukaryota			33208.0	Metazoa					6656.0	Arthropoda	6960.0	Hexapoda			50557.0	Insecta	7496.0	Pterygota			7399.0	Hymenoptera	7400.0	Apocrita	1955251.0	Proctotrupomorpha	7422.0	Chalcidoidea	7489.0	Trichogrammatidae							7490.0	Trichogramma							54128.0	Trichogramma kaykai								
+ANPAAINNVDEFK	False	3072316	Mesorhizobium dulcispinae	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					356.0	Hyphomicrobiales							69277.0	Phyllobacteriaceae							68287.0	Mesorhizobium							3072316.0	Mesorhizobium dulcispinae								
+GEIGRAVQQECR	False	37863	Steinernema glaseri	species	2759.0	Eukaryota			33208.0	Metazoa					6231.0	Nematoda					119089.0	Chromadorea					6236.0	Rhabditida	6300.0	Tylenchina	2082223.0	Panagrolaimomorpha	2082224.0	Strongyloidoidea	33253.0	Steinernematidae							34507.0	Steinernema							37863.0	Steinernema glaseri								
+GLNFGMDLTKYK	False	976	Bacteroidota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota																																												
+LSDGRELCLDPK	False	314293	Simiiformes	infraorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes																												
+EQIKKFGNK	False	1	root	no rank																																																								
+TVTLMELIR	False	1	root	no rank																																																								
+TVTMLELIR	False	2759	Eukaryota	domain	2759.0	Eukaryota																																																						
+TPKIQVYSR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+NFEITIKAR	False	1	root	no rank																																																								
+SQIDNAPEERER	False	3379134	Pseudomonadati	kingdom	2.0	Bacteria			3379134.0	Pseudomonadati																																																		
+MQREGMFREMK	False	3379134	Pseudomonadati	kingdom	2.0	Bacteria			3379134.0	Pseudomonadati																																																		
+DVQQQFASGVVTNGER	False	1125411	Candidatus Pseudothioglobus singularis PS1	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria													3399801.0	Candidatus Pseudothioglobaceae							2841677.0	Candidatus Pseudothioglobus							1427364.0	Candidatus Pseudothioglobus singularis			1125411.0	Candidatus Pseudothioglobus singularis PS1				
+FFQYDTWKQSTQR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+FPEMIADIK	False	2	Bacteria	domain	2.0	Bacteria																																																						
+DIESMEVLK	False	1	root	no rank																																																								
+EIRELMEK	False	1	root	no rank																																																								
+DNTTLIDGAGAK	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+VDQLKSDQSR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+SSGVPPEVFTR	False	9604	Hominidae	family	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes	314295.0	Hominoidea	9604.0	Hominidae																								
+SRGEGSQVTVR	False	1329800	Arenicella chitinivorans	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria					1617890.0	Arenicellales							1617891.0	Arenicellaceae							904708.0	Arenicella							1329800.0	Arenicella chitinivorans								
+SVQAVQPSGNYAIIK	False	666509	Planktomarina temperata RCA23	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae							1284657.0	Planktomarina							1284658.0	Planktomarina temperata			666509.0	Planktomarina temperata RCA23				
+NGDILTLKTHSTFK	False	314146	Euarchontoglires	superorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires																																		
+TEGVITVEEAK	False	3379134	Pseudomonadati	kingdom	2.0	Bacteria			3379134.0	Pseudomonadati																																																		
+YGCQESLVDAIRR	False	563835	Chitinophagaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					1853228.0	Chitinophagia					1853229.0	Chitinophagales							563835.0	Chitinophagaceae																								
+GFFGPPNMSNKDKK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+NTTWTMSRDVDLK	False	31989	Paracoccaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae																								
+EGDEVEFDLQEGNK	False	49546	Flavobacteriaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae																								
+MSCRQFSSSYLSR	False	314293	Simiiformes	infraorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes																												
+YPDHMKQHDFFK	False	1	root	no rank																																																								
+MVTHYAVSK	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+KLKQEQESLEYEFR	False	200644	Flavobacteriales	order	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales																																
+TTCTGVEMFRKLLDR	False	1	root	no rank																																																								
+SVCTGVEMFRKLLDR	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+IGYNFDNGISISNRTR	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+NIADTGILPDR	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+NLADTGILPDR	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+MTNPDDHIVLPETISK	False	314261	Candidatus Pelagibacter ubique HTCC1002	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter							198252.0	Candidatus Pelagibacter communis			314261.0	Candidatus Pelagibacter ubique HTCC1002				
+MTNPDDHLVLPETISK	False	314261	Candidatus Pelagibacter ubique HTCC1002	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter							198252.0	Candidatus Pelagibacter communis			314261.0	Candidatus Pelagibacter ubique HTCC1002				
+KVTYVTGDTQTNADASR	False	1336806	Reinekea forsetii	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria					135619.0	Oceanospirillales							255527.0	Saccharospirillaceae							230494.0	Reinekea							1336806.0	Reinekea forsetii								
+GVESVALTYTNNDYGK	False	441112	Tropicimonas isoalkanivorans	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							2854170.0	Roseobacteraceae							599652.0	Tropicimonas							441112.0	Tropicimonas isoalkanivorans								
+GIDTVAVTYTNNDYGK	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+NEMVGEKGLAPEVADR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+HGKGSVANDVTDEMVR	False	1	root	no rank																																																								
+DKVVSMHYTLK	False	1125411	Candidatus Pseudothioglobus singularis PS1	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria													3399801.0	Candidatus Pseudothioglobaceae							2841677.0	Candidatus Pseudothioglobus							1427364.0	Candidatus Pseudothioglobus singularis			1125411.0	Candidatus Pseudothioglobus singularis PS1				
+QGEILSNATTFR	False	666509	Planktomarina temperata RCA23	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae							1284657.0	Planktomarina							1284658.0	Planktomarina temperata			666509.0	Planktomarina temperata RCA23				
+GWDKIVGEFSAK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+DLNANDLDAAVK	False	2	Bacteria	domain	2.0	Bacteria																																																						
+CDEPLVDGLLK	False	1	root	no rank																																																								
+GKKSCHTAVDR	False	33208	Metazoa	kingdom	2759.0	Eukaryota			33208.0	Metazoa																																																		
+MATQTCTPTFSTGSIK	False	9606	Homo sapiens	species	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes	314295.0	Hominoidea	9604.0	Hominidae	207598.0	Homininae					9605.0	Homo							9606.0	Homo sapiens								
+CVAAGMNPMDLKR	False	1	root	no rank																																																								
+EVDEQMLNVQNK	True	1	root	no rank																																																								
+GLFSSPASCLMHR	False	666509	Planktomarina temperata RCA23	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae							1284657.0	Planktomarina							1284658.0	Planktomarina temperata			666509.0	Planktomarina temperata RCA23				
+GYTSPYFVTNADK	False	204441	Rhodospirillales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204441.0	Rhodospirillales																																
+WIERANMDGSQR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+TTPSVVAFTEDGEK	False	198252	Candidatus Pelagibacter communis	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter							198252.0	Candidatus Pelagibacter communis								
+EISVEEKLR	False	1	root	no rank																																																								
+EVTVEEKLR	False	1	root	no rank																																																								
+LVTADKEAQK	False	49546	Flavobacteriaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae																								
+GINALQMDIK	False	1	root	no rank																																																								
+GPNAAALYGLR	False	49546	Flavobacteriaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae																								
+YYDKDADLSIIQGK	False	1	root	no rank																																																								
+GFTGIDDPYEAPEK	False	1	root	no rank																																																								
+YVNTDSQAVYEAIR	False	2563896	Candidatus Pelagibacter giovannonii	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter							2563896.0	Candidatus Pelagibacter giovannonii								
+EHKAMVENLSRGDK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+EDPQTFYYAVAVVK	False	314293	Simiiformes	infraorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes																												
+QDPSVQAVLCCDNVNR	False	32011	Methylophilaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28216.0	Betaproteobacteria					32003.0	Nitrosomonadales							32011.0	Methylophilaceae																								
+RLGTAWCSCREGFMK	False	314293	Simiiformes	infraorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes																												
+GTQTYVDIVEGMQFDR	False	1850246	Urechidicola croceus	species	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae							2700084.0	Urechidicola							1850246.0	Urechidicola croceus								
+QGAFYNQIVEQR	False	89184	Ruegeria pomeroyi	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							2854170.0	Roseobacteraceae							97050.0	Ruegeria							89184.0	Ruegeria pomeroyi								
+SWGLTPIMQYEK	False	1125411	Candidatus Pseudothioglobus singularis PS1	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria													3399801.0	Candidatus Pseudothioglobaceae							2841677.0	Candidatus Pseudothioglobus							1427364.0	Candidatus Pseudothioglobus singularis			1125411.0	Candidatus Pseudothioglobus singularis PS1				
+ATEDEGSEQKIPEATNR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+SHKFSSGSFTEGRLAAK	False	2	Bacteria	domain	2.0	Bacteria																																																						
+LRMLFKDDYPSSPPK	False	33208	Metazoa	kingdom	2759.0	Eukaryota			33208.0	Metazoa																																																		
+SIGVSWASFQEERWK	False	666509	Planktomarina temperata RCA23	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae							1284657.0	Planktomarina							1284658.0	Planktomarina temperata			666509.0	Planktomarina temperata RCA23				
+TGQAPGYSYTAANK	False	33208	Metazoa	kingdom	2759.0	Eukaryota			33208.0	Metazoa																																																		
+DWENPGVTQLNR	False	1	root	no rank																																																								
+VVTSAGIIGTVER	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+AVAAATLGDASKVK	False	3379134	Pseudomonadati	kingdom	2.0	Bacteria			3379134.0	Pseudomonadati																																																		
+LLERSARLSEK	False	1485	Clostridium	genus	2.0	Bacteria			1783272.0	Bacillati					1239.0	Bacillota					186801.0	Clostridia					186802.0	Eubacteriales							31979.0	Clostridiaceae							1485.0	Clostridium																
+AEYTMELAQDLK	False	10665	Tequatrovirus T4	species	10239.0	Viruses	2731341.0	Duplodnaviria	2731360.0	Heunggongvirae					2731618.0	Uroviricota					2731619.0	Caudoviricetes					3420545.0	Pantevenvirales							2946170.0	Straboviridae	1198136.0	Tevenvirinae					10663.0	Tequatrovirus							10665.0	Tequatrovirus T4								
+LESVTMDMLGTAK	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+DSEERVKMNMER	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+DSGELIDMAVSAGDK	False	2854170	Roseobacteraceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							2854170.0	Roseobacteraceae																								
+YSQQQLMETSHR	False	1	root	no rank																																																								
+LVAAGMNPMDLKR	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+ELISNSSDAIDKR	False	2	Bacteria	domain	2.0	Bacteria																																																						
+VGGMSEVEVKERK	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+LNHLVDDKMHAR	False	1	root	no rank																																																								
+DYLMTYGISSDR	False	2563896	Candidatus Pelagibacter giovannonii	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter							2563896.0	Candidatus Pelagibacter giovannonii								
+EYPMILTSGR	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+HQTVPQNTGGK	False	314146	Euarchontoglires	superorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires																																		
+MVAIINSMTPK	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+NLDVYAADLSR	False	204457	Sphingomonadales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204457.0	Sphingomonadales																																
+FHYKTDQGIK	False	33208	Metazoa	kingdom	2759.0	Eukaryota			33208.0	Metazoa																																																		
+AEQYAVITWR	False	1	root	no rank																																																								
+SFISAASFQETTK	False	1	root	no rank																																																								
+SFLSAASFQETTK	False	1	root	no rank																																																								
+SANIVLEDADLEK	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+GITISTAHVEYESAAR	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+TVAFVAANESDPLSQR	False	28211	Alphaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria																																						
+MLQGRLFAYPDTHR	False	1	root	no rank																																																								
+VTVGIMYMLK	False	2	Bacteria	domain	2.0	Bacteria																																																						
+LAGEILDAAEGK	False	1	root	no rank																																																								
+GKKMAGHMGAAK	False	1	root	no rank																																																								
+ITLNMGVGEAIGDK	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+MESLNVNAKNWK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+LAYENEFGPIGK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+HIQKEDVPSER	False	27592	Bovinae	subfamily	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314145.0	Laurasiatheria	91561.0	Artiodactyla	9845.0	Ruminantia	35500.0	Pecora			9895.0	Bovidae	27592.0	Bovinae																						
+IAVSGFRAGSCGR	False	9935	Ovis	genus	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314145.0	Laurasiatheria	91561.0	Artiodactyla	9845.0	Ruminantia	35500.0	Pecora			9895.0	Bovidae	9963.0	Caprinae					9935.0	Ovis																
+VGASTEIEMKEK	False	1	root	no rank																																																								
+IAMAFEQDAFSQDVR	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+AAAMSMIPTSTGAAK	False	1	root	no rank																																																								
+GIIQGSLDSGAFDK	False	28211	Alphaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria																																						
+GLSSDSTLVMVNGK	False	1	root	no rank																																																								
+LYDLDIENRTR	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+LAKEYEATLEECCAK	False	27592	Bovinae	subfamily	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314145.0	Laurasiatheria	91561.0	Artiodactyla	9845.0	Ruminantia	35500.0	Pecora			9895.0	Bovidae	27592.0	Bovinae																						
+AANANNAEAQIDLISVK	False	40222	Methylophaga	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria					72273.0	Thiotrichales							135616.0	Piscirickettsiaceae							40222.0	Methylophaga																
+TGRNPQTGAEIQISAAK	False	28228	Colwellia	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria					135622.0	Alteromonadales							267889.0	Colwelliaceae							28228.0	Colwellia																
+FVAAGMNPMDLK	False	1	root	no rank																																																								
+GYSLGNWVCAAK	False	8782	Aves	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	8782.0	Aves																																						
+QYIFGYAGPDDR	False	1470561	Boseongicola aestuarii	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae							1648497.0	Boseongicola							1470561.0	Boseongicola aestuarii								
+DVQPGDQIEVFER	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+KSSMTLGAGGSSPSHK	False	207598	Homininae	subfamily	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes	314295.0	Hominoidea	9604.0	Hominidae	207598.0	Homininae																						
+DARDQYEIRTHK	False	1	root	no rank																																																								
+VQDWTDDQIAAIR	False	976	Bacteroidota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota																																												
+GVISSPEQLIQGK	False	976	Bacteroidota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota																																												
+EAKGIVDSAPAAVK	False	2	Bacteria	domain	2.0	Bacteria																																																						
+LVAENIAQQLEK	False	2	Bacteria	domain	2.0	Bacteria																																																						
+AGETVAGFNNLSDSAR	False	1125411	Candidatus Pseudothioglobus singularis PS1	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria													3399801.0	Candidatus Pseudothioglobaceae							2841677.0	Candidatus Pseudothioglobus							1427364.0	Candidatus Pseudothioglobus singularis			1125411.0	Candidatus Pseudothioglobus singularis PS1				
+ADYSAEVGALAAAGGER	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+SGDVFYLHSRLLER	False	3398	Magnoliopsida	class	2759.0	Eukaryota			33090.0	Viridiplantae					35493.0	Streptophyta	131221.0	Streptophytina			3398.0	Magnoliopsida																																						
+EYNLALGERRANSAK	False	3379134	Pseudomonadati	kingdom	2.0	Bacteria			3379134.0	Pseudomonadati																																																		
+LGTYNPLLAKDSEDR	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+AVEQLFEVKVDCVR	False	1336806	Reinekea forsetii	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria					135619.0	Oceanospirillales							255527.0	Saccharospirillaceae							230494.0	Reinekea							1336806.0	Reinekea forsetii								
+GTNEYNLALGERRAK	False	1765737	Dissulfurirhabdus thermomarina	species	2.0	Bacteria			3379134.0	Pseudomonadati					200940.0	Thermodesulfobacteriota					3031452.0	Dissulfuribacteria					3031453.0	Dissulfuribacterales							3031471.0	Dissulfuribacteraceae							1840207.0	Dissulfurirhabdus							1765737.0	Dissulfurirhabdus thermomarina								
+ALKGMIPADCPYTVR	False	49546	Flavobacteriaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae																								
+RTMSEVGGSVEDLIAK	False	314295	Hominoidea	superfamily	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes	314295.0	Hominoidea																										
+GSLILVDYTAK	False	651137	Nitrososphaerota	phylum	2157.0	Archaea			1783275.0	Thermoproteati					651137.0	Nitrososphaerota																																												
+MGIALGKLANEDPSFR	False	1125411	Candidatus Pseudothioglobus singularis PS1	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria													3399801.0	Candidatus Pseudothioglobaceae							2841677.0	Candidatus Pseudothioglobus							1427364.0	Candidatus Pseudothioglobus singularis			1125411.0	Candidatus Pseudothioglobus singularis PS1				
+EGLKLVAAGMNPMDLK	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+VAEHVLSGDFTRTMR	False	659428	Marivita	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							2854170.0	Roseobacteraceae							659428.0	Marivita																
+TVAFIAANESDPLSQR	False	28211	Alphaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria																																						
+NLDIERPTYTNLNR	False	1	root	no rank																																																								
+TSTRSSAKTLK	False	314293	Simiiformes	infraorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes																												
+DGTLMIPAINVNDSVTK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+KGKIAQISAYMAYTSR	False	585455	Thiohalobacter thiocyanaticus	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria					3085109.0	Thiohalobacterales							3085110.0	Thiohalobacteraceae							1273155.0	Thiohalobacter							585455.0	Thiohalobacter thiocyanaticus								
+TITLEVEPSDTIDNIK	False	1	root	no rank																																																								
+RVKDSDDVPMVLVGNK	False	1	root	no rank																																																								
+TITLEVEPSDTIENVK	True	1	root	no rank																																																								
+RANQIVDEAKVQAR	False	1	root	no rank																																																								
+GEAGDNAGLLLRGINK	False	3379134	Pseudomonadati	kingdom	2.0	Bacteria			3379134.0	Pseudomonadati																																																		
+VAAAVGTVPEQEWLK	False	28211	Alphaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria																																						
+EVGVSVPVVVR	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+SPLPIDIVSAK	False	52959	Polaribacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae							52959.0	Polaribacter																
+VGAATEIEMKEK	False	1	root	no rank																																																								
+VAVFTQGDNVQK	False	1125411	Candidatus Pseudothioglobus singularis PS1	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria													3399801.0	Candidatus Pseudothioglobaceae							2841677.0	Candidatus Pseudothioglobus							1427364.0	Candidatus Pseudothioglobus singularis			1125411.0	Candidatus Pseudothioglobus singularis PS1				
+IGAATEVEMKEK	False	3379134	Pseudomonadati	kingdom	2.0	Bacteria			3379134.0	Pseudomonadati																																																		
+SFRPPEPYKGK	False	1	root	no rank																																																								
+AYRPPEPYKGK	False	1	root	no rank																																																								
+TIAMDATEGLKR	False	2	Bacteria	domain	2.0	Bacteria																																																						
+RDAHKSEVAHR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+GALDTTGVDGR	False	3379134	Pseudomonadati	kingdom	2.0	Bacteria			3379134.0	Pseudomonadati																																																		
+EGWDNLLSK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+LDAAAIWEPTASR	False	420662	Methylibium petroleiphilum PM1	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28216.0	Betaproteobacteria					80840.0	Burkholderiales							2975441.0	Sphaerotilaceae							316612.0	Methylibium							105560.0	Methylibium petroleiphilum			420662.0	Methylibium petroleiphilum PM1				
+DVLFFVDNIYR	False	1	root	no rank																																																								
+NGTLSMPAINVNDSVTK	False	49546	Flavobacteriaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae																								
+EASDSGSLLGGETISVVR	False	198252	Candidatus Pelagibacter communis	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter							198252.0	Candidatus Pelagibacter communis								
+MGEALGRLAKEDPSFR	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+FAVIDVNWLSMPNVR	False	666509	Planktomarina temperata RCA23	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae							1284657.0	Planktomarina							1284658.0	Planktomarina temperata			666509.0	Planktomarina temperata RCA23				
+TPPSSGEPPKSGDR	False	314293	Simiiformes	infraorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes																												
+DTQTTTCTGVEMFR	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+EQIDMDDYVDYLK	False	2854170	Roseobacteraceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							2854170.0	Roseobacteraceae																								
+YKAAFTECCQAADK	False	9443	Primates	order	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates																																
+SSGETFAQIKAESSNPK	False	28211	Alphaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria																																						
+VINFGENALGETEYPK	False	338190	Nitrosopumilaceae	family	2157.0	Archaea			1783275.0	Thermoproteati					651137.0	Nitrososphaerota					1643678.0	Nitrososphaeria					31932.0	Nitrosopumilales							338190.0	Nitrosopumilaceae																								
+ELEDGRTLSDYNIQK	False	1	root	no rank																																																								
+RLQQELMTLMMSGDK	False	33208	Metazoa	kingdom	2759.0	Eukaryota			33208.0	Metazoa																																																		
+AEFDVYAEDIPK	False	338191	Nitrosopumilus	genus	2157.0	Archaea			1783275.0	Thermoproteati					651137.0	Nitrososphaerota					1643678.0	Nitrososphaeria					31932.0	Nitrosopumilales							338190.0	Nitrosopumilaceae							338191.0	Nitrosopumilus																
+DSGFQMNQLRGK	False	314293	Simiiformes	infraorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes																												
+DEGLYGAGQDLLK	False	338191	Nitrosopumilus	genus	2157.0	Archaea			1783275.0	Thermoproteati					651137.0	Nitrososphaerota					1643678.0	Nitrososphaeria					31932.0	Nitrosopumilales							338190.0	Nitrosopumilaceae							338191.0	Nitrosopumilus																
+FAGSADALWAELK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+EFTPPVQAAYQK	False	33208	Metazoa	kingdom	2759.0	Eukaryota			33208.0	Metazoa																																																		
+GYLSPYFVTNADK	False	1	root	no rank																																																								
+GYLSPYFVTNGEK	False	3379134	Pseudomonadati	kingdom	2.0	Bacteria			3379134.0	Pseudomonadati																																																		
+AYNTVIPSSGK	False	1	root	no rank																																																								
+EAVESLFDVK	False	666509	Planktomarina temperata RCA23	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae							1284657.0	Planktomarina							1284658.0	Planktomarina temperata			666509.0	Planktomarina temperata RCA23				
+AGEAAKEYGLK	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+KYEEEVALR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+ASCLYGQLPK	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+GVIFYESHGK	False	4893	Saccharomycetaceae	family	2759.0	Eukaryota			4751.0	Fungi	451864.0	Dikarya			4890.0	Ascomycota	147537.0	Saccharomycotina			4891.0	Saccharomycetes					4892.0	Saccharomycetales							4893.0	Saccharomycetaceae																								
+IAQISAYMAYTSR	False	585455	Thiohalobacter thiocyanaticus	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria					3085109.0	Thiohalobacterales							3085110.0	Thiohalobacteraceae							1273155.0	Thiohalobacter							585455.0	Thiohalobacter thiocyanaticus								
+GYLSPYFITNADK	False	3379134	Pseudomonadati	kingdom	2.0	Bacteria			3379134.0	Pseudomonadati																																																		
+GFLSPYFVTNSEK	False	1	root	no rank																																																								
+GYLSPYFVTNAEK	False	1	root	no rank																																																								
+MPHSHPALTPEQK	False	9986	Oryctolagus cuniculus	species	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9975.0	Lagomorpha							9979.0	Leporidae							9984.0	Oryctolagus							9986.0	Oryctolagus cuniculus								
+SAALNYNDIWGMR	False	338191	Nitrosopumilus	genus	2157.0	Archaea			1783275.0	Thermoproteati					651137.0	Nitrososphaerota					1643678.0	Nitrososphaeria					31932.0	Nitrosopumilales							338190.0	Nitrosopumilaceae							338191.0	Nitrosopumilus																
+CQYEAMVEANRR	False	9604	Hominidae	family	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes	314295.0	Hominoidea	9604.0	Hominidae																								
+NLIIQQIEAEQMNK	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+AVKEGVSKDEAEGIQK	False	754435	Aureicoccus marinus	species	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae							1433989.0	Aureicoccus							754435.0	Aureicoccus marinus								
+DCHLARVPSHAVVAR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+LGHMIDDKMHAR	False	976	Bacteroidota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota																																												
+TDAPDLPEENQAR	False	314146	Euarchontoglires	superorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires																																		
+SHKFSSGSFTEGR	False	2	Bacteria	domain	2.0	Bacteria																																																						
+SQESGPEWRSFQK	False	338190	Nitrosopumilaceae	family	2157.0	Archaea			1783275.0	Thermoproteati					651137.0	Nitrososphaerota					1643678.0	Nitrososphaeria					31932.0	Nitrosopumilales							338190.0	Nitrosopumilaceae																								
+EVEYVIPSNDDASK	False	49546	Flavobacteriaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae																								
+ILECETGYNTEK	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+TAGWNIPMGLLYNK	False	33208	Metazoa	kingdom	2759.0	Eukaryota			33208.0	Metazoa																																																		
+APVAGIAMGLIKEDDK	False	33951	Acetobacterium	genus	2.0	Bacteria			1783272.0	Bacillati					1239.0	Bacillota					186801.0	Clostridia					186802.0	Eubacteriales							186806.0	Eubacteriaceae							33951.0	Acetobacterium																
+LLDSGEAGDNVGVLLR	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+VTALVNWVQQTLAAN	False	35500	Pecora	infraorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314145.0	Laurasiatheria	91561.0	Artiodactyla	9845.0	Ruminantia	35500.0	Pecora																												
+FTGNITDSSFTMGR	False	1	root	no rank																																																								
+GYLSPYFVTDSER	False	1	root	no rank																																																								
+APVAGIAMGLIKEGER	False	2	Bacteria	domain	2.0	Bacteria																																																						
+AALESFTGNVTSALK	False	52959	Polaribacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae							52959.0	Polaribacter																
+FGERAFKAWAVAR	False	2759	Eukaryota	domain	2759.0	Eukaryota																																																						
+NIAELGIYPAVDPLDSTSR	False	1	root	no rank																																																								
+QVAELGIYPAVDPLDSTSR	False	2	Bacteria	domain	2.0	Bacteria																																																						
+VFGRCELAAAMKR	False	8976	Galliformes	order	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	8782.0	Aves			1549675.0	Galloanserae	8976.0	Galliformes																																
+ALIFNMIEGVSK	False	2738844	Polaribacter pectinis	species	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae							52959.0	Polaribacter							2738844.0	Polaribacter pectinis								
+IAELEGQFGFVK	False	198252	Candidatus Pelagibacter communis	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter							198252.0	Candidatus Pelagibacter communis								
+PPYTVVYFPVR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+SVAAYSKQGTMWCTGSLVNNSANDK	False	68	Lysobacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria					135614.0	Lysobacterales							32033.0	Lysobacteraceae							68.0	Lysobacter																
+SLGQFNLEGIPNAPK	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+GEAGDNVGVLLRGTAR	False	28181	Magnetovibrio blakemorei	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204441.0	Rhodospirillales							3031143.0	Magnetovibrionaceae							1313115.0	Magnetovibrio							28181.0	Magnetovibrio blakemorei								
+MYRYLGEALLLSR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+AELENSTLDLVVAGTK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+SGSARPNTEKVGTVTR	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+GARKSTPFAAQVAAER	False	1	root	no rank																																																								
+VARGSQTVSVWKDAR	False	947567	Litoreibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							2854170.0	Roseobacteraceae							947567.0	Litoreibacter																
+DAGMNGLDEGQALTFEVEDGPK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+SRKSENPSITR	False	1	root	no rank																																																								
+FPGQLNSDLRK	True	1	root	no rank																																																								
+GTGNSEVVLDRK	False	3379134	Pseudomonadati	kingdom	2.0	Bacteria			3379134.0	Pseudomonadati																																																		
+VIIEPMQAETK	False	1775166	Croceitalea marina	species	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae							574891.0	Croceitalea							1775166.0	Croceitalea marina								
+VLIEPMQAETK	False	1775166	Croceitalea marina	species	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae							574891.0	Croceitalea							1775166.0	Croceitalea marina								
+EITSLADLDGLK	False	28211	Alphaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria																																						
+QGDAVWEDIVR	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+YVGMSSFGQRR	False	2854170	Roseobacteraceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							2854170.0	Roseobacteraceae																								
+FVSTTTSCRTK	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+EAMAPKHKEMPFPK	False	27592	Bovinae	subfamily	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314145.0	Laurasiatheria	91561.0	Artiodactyla	9845.0	Ruminantia	35500.0	Pecora			9895.0	Bovidae	27592.0	Bovinae																						
+ETLDVDGVEYPLVK	False	49546	Flavobacteriaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae																								
+GILYVFDAK	False	52959	Polaribacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae							52959.0	Polaribacter																
+GETQLSPEEKLLR	False	2	Bacteria	domain	2.0	Bacteria																																																						
+EGVERGQVLCKPK	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+SELIDAVAASADLPK	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+TAEDYLGTEVTR	False	2762318	Weeksellaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							2762318.0	Weeksellaceae																								
+GYDIDVMTELAK	False	1	root	no rank																																																								
+GTTKGVETDFDGK	False	561505	Tenacibaculum gallaicum	species	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae							104267.0	Tenacibaculum							561505.0	Tenacibaculum gallaicum								
+YGCKESAVDAVR	False	1	root	no rank																																																								
+LLEMIESGELK	False	2	Bacteria	domain	2.0	Bacteria																																																						
+LLEMLEEGSLK	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+VNVYQTSDAILAEQLK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+EQVGSFTIEGELR	False	49546	Flavobacteriaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae																								
+NLPFSSLSDDLEK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+QATKEAGEIAGLEVK	False	2829795	Parvicella tangerina	species	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							2975259.0	Parvicellaceae							2975260.0	Parvicella							2829795.0	Parvicella tangerina								
+MKTIWIANKHTGK	False	207598	Homininae	subfamily	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes	314295.0	Hominoidea	9604.0	Hominidae	207598.0	Homininae																						
+DLESSSLILEPLAR	False	31989	Paracoccaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae																								
+VLQANISDTSVIVKMDNSR	False	314145	Laurasiatheria	superorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314145.0	Laurasiatheria																																		
+MKNGTLVMPAINVNDSVTK	False	976	Bacteroidota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota																																												
+AFLASPEYVNLPINGNGKQ	False	207598	Homininae	subfamily	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes	314295.0	Hominoidea	9604.0	Hominidae	207598.0	Homininae																						
+TTPSVVAFTEDGEKLVGQPAKR	False	198252	Candidatus Pelagibacter communis	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter							198252.0	Candidatus Pelagibacter communis								
+AFDYRVLDASTQEIVNTAK	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+TTVGYMYMLKLNHLVDDK	False	1	root	no rank																																																								
+ATKEQLKAVMDDFAAFVEK	False	207598	Homininae	subfamily	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes	314295.0	Hominoidea	9604.0	Hominidae	207598.0	Homininae																						
+ANKGCPDTDGDGVVDK	False	52959	Polaribacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae							52959.0	Polaribacter																
+GLCPGLPDWTALK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+LKEGMLSIMSYR	False	314295	Hominoidea	superfamily	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes	314295.0	Hominoidea																										
+NPQTGAEIQISAAK	False	28228	Colwellia	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria					135622.0	Alteromonadales							267889.0	Colwelliaceae							28228.0	Colwellia																
+DSDEILVGQPAKR	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+TDLENELLYLK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+TDIENELLYLK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+TDLENEILYLK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+TDLENELLYIK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+EAEVSEIGQVLSVGDGIAR	False	28211	Alphaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria																																						
+DIGVASVAMGGGDILPALEK	False	1	root	no rank																																																								
+DIGVASVSMGGGDILPALEK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+HDTSLKPISVSYNPATAK	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+MQQLNPSEISEIIKQR	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+EAKELVDGAPSTIKEGASK	False	3238302	Zhongshania arctica	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria					1706369.0	Cellvibrionales							1706375.0	Spongiibacteraceae							1434050.0	Zhongshania							3238302.0	Zhongshania arctica								
+VFYDALDIVEER	False	49546	Flavobacteriaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae																								
+CLNNRFAAFIDK	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+NDDYVAGGASSVATTFFGDAPK	False	666509	Planktomarina temperata RCA23	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae							1284657.0	Planktomarina							1284658.0	Planktomarina temperata			666509.0	Planktomarina temperata RCA23				
+IMNGEADAMSLDGGFVYIAGK	False	314146	Euarchontoglires	superorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires																																		
+KLLDEGRAGENCGILLR	False	1	root	no rank																																																								
+LLDSGEAGDNVGVLLRGTK	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+EKGLALVNIAQPFK	False	28211	Alphaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria																																						
+LSLIDPTLSTGIIGK	False	198252	Candidatus Pelagibacter communis	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter							198252.0	Candidatus Pelagibacter communis								
+LSLLDPTLSTGIIGK	False	198252	Candidatus Pelagibacter communis	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter							198252.0	Candidatus Pelagibacter communis								
+DIGVAAVAMGGGDILPALEK	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+AGPAALGSASADSAALLGWAR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+DYDWSIDQVLK	False	1898749	Candidatus Nitrosomarinus catalinensis	species	2157.0	Archaea			1783275.0	Thermoproteati					651137.0	Nitrososphaerota					1643678.0	Nitrososphaeria					31932.0	Nitrosopumilales							338190.0	Nitrosopumilaceae							1993653.0	Candidatus Nitrosomarinus							1898749.0	Candidatus Nitrosomarinus catalinensis								
+VAFSGMEEGLSVR	False	447467	Simiduia	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria					1706369.0	Cellvibrionales							1706371.0	Cellvibrionaceae							447467.0	Simiduia																
+SSIAIMEAGEPWFK	False	1	root	no rank																																																								
+YSTDLAKLMNEHK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+EGVFREMKIK	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+EGVFREMKLK	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+GNQLAFGTFGIK	False	200643	Bacteroidia	class	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					200643.0	Bacteroidia																																						
+QASFIPAFFPK	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+FTALQSGEIDMLSR	False	3379134	Pseudomonadati	kingdom	2.0	Bacteria			3379134.0	Pseudomonadati																																																		
+IYSADVSTADIAAMR	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+LESVTMDMLGTAKR	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+TKGKSADFTNFDPR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+IIAEGANGPTTPEADK	False	1	root	no rank																																																								
+ADSRDPASDQMQHWK	False	207598	Homininae	subfamily	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes	314295.0	Hominoidea	9604.0	Hominidae	207598.0	Homininae																						
+LECEINTYRSLLESEDCK	False	314146	Euarchontoglires	superorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires																																		
+DVTPIAGVIGDYGAIAVAK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+HPHPHLSFMAIPPK	False	35500	Pecora	infraorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314145.0	Laurasiatheria	91561.0	Artiodactyla	9845.0	Ruminantia	35500.0	Pecora																												
+DAKNKLNDLEDALQQAK	False	314293	Simiiformes	infraorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes																												
+ITWDIIDVYAK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+TAAENDFVTLKK	False	8287	Sarcopterygii	superclass	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii																																								
+SANCLKAEQIYYIGDLIQK	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+RESYSGVTLDPRGIYGTISR	False	314293	Simiiformes	infraorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes																												
+ESYSGVTLDPRGIYGTISRR	False	314293	Simiiformes	infraorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes																												
+IMDVLGNPIDEKGPIGEKER	False	261963	Kangiella	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria					2887327.0	Kangiellales							1920240.0	Kangiellaceae							261963.0	Kangiella																
+DAIAPAIEAAANEGIPVIGYDR	False	666509	Planktomarina temperata RCA23	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae							1284657.0	Planktomarina							1284658.0	Planktomarina temperata			666509.0	Planktomarina temperata RCA23				
+EQRAAQKADVLTTGAGNPVGDK	False	314293	Simiiformes	infraorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes																												
+EPLGPVVRQGDDEWFNIVR	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+DMIELVEEEIRELLTSYK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+TLVVHEKADDLGKGGNEESTK	False	2759	Eukaryota	domain	2759.0	Eukaryota																																																						
+ANLTLEVQQQLGDNVVR	False	1125411	Candidatus Pseudothioglobus singularis PS1	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria													3399801.0	Candidatus Pseudothioglobaceae							2841677.0	Candidatus Pseudothioglobus							1427364.0	Candidatus Pseudothioglobus singularis			1125411.0	Candidatus Pseudothioglobus singularis PS1				
+LQAERNHLQDVLEGFK	False	314146	Euarchontoglires	superorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires																																		
+ILTVGDAVNFIAGK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+NVKSKIGSTENLK	False	89593	Craniata	subphylum	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata																																										
+IADQTDGLLQEFKQVNK	False	1	root	no rank																																																								
+LGMALGKLAEEDPTFQVK	False	976	Bacteroidota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota																																												
+LGIPVNWVDYSGGLSEIK	False	1	root	no rank																																																								
+INPKNYTDNELEKITR	False	89593	Craniata	subphylum	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata																																										
+YLNMPIVIFNKPGAGGQK	False	1	root	no rank																																																								
+LGMALAKLAEEDPTFQVK	False	976	Bacteroidota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota																																												
+AGTLVMPAINVNDSVTKSK	False	200473	Brumimicrobium	genus	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							1853230.0	Crocinitomicaceae							200473.0	Brumimicrobium																
+AISEKGIYPAVDPLGSTSR	False	2	Bacteria	domain	2.0	Bacteria																																																						
+ESLIDGIRRATDVMIAGK	False	1094556	Bartonella rattimassiliensis 15908	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					356.0	Hyphomicrobiales							772.0	Bartonellaceae							773.0	Bartonella							270250.0	Bartonella rattimassiliensis			1094556.0	Bartonella rattimassiliensis 15908				
+LGIPVNWVDYTGGLSEIK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+VALVDGQKLYDLDIENR	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+AEVKFEGDTLVNRIELK	False	1	root	no rank																																																								
+IERLEDSKPETKIEFK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+IATPRGAAPPGQKGQANATR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+ILVDAALAEEEKAKMDK	False	49546	Flavobacteriaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae																								
+RVDELELSVRSANCLK	False	3379134	Pseudomonadati	kingdom	2.0	Bacteria			3379134.0	Pseudomonadati																																																		
+AGNVALMNMWGSRIGALK	False	1125411	Candidatus Pseudothioglobus singularis PS1	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria													3399801.0	Candidatus Pseudothioglobaceae							2841677.0	Candidatus Pseudothioglobus							1427364.0	Candidatus Pseudothioglobus singularis			1125411.0	Candidatus Pseudothioglobus singularis PS1				
+RVGGATYQVPVEVRSDR	False	2	Bacteria	domain	2.0	Bacteria																																																						
+ESAVDAVRRATDVMLAGK	False	200644	Flavobacteriales	order	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales																																
+MAEDIVGLTLLEAQELK	False	53945	Octadecabacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							2854170.0	Roseobacteraceae							53945.0	Octadecabacter																
+VLIDYLVDEFK	False	1	root	no rank																																																								
+ETMQFLNDRLASYLEK	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+SGVNAVKVGIGPGSICTTR	False	91347	Enterobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria					91347.0	Enterobacterales																																
+TDVDRGLIMIKGAVPGSK	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+VRINVEESVDGKVVSSR	False	91561	Artiodactyla	order	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314145.0	Laurasiatheria	91561.0	Artiodactyla																																
+VMKYLLMNQPNYKLAYENEFGPIGK	False	198252	Candidatus Pelagibacter communis	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter							198252.0	Candidatus Pelagibacter communis								
+EVASQTSDVAGDGTTTATVLAQAILNEGLK	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+GILAADESTGSIAKRLQSIGTENTEENR	False	33208	Metazoa	kingdom	2759.0	Eukaryota			33208.0	Metazoa																																																		
+VAVPLGTMAEYVFDESMK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+TTCTGVEMFRKSLDEGR	False	1	root	no rank																																																								
+ETSMNIKRLMDLGCYR	False	1	root	no rank																																																								
+TFDTITNTILDALK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+TALAMRWLVDYAR	False	64971	Allopseudospirillum japonicum	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria					135619.0	Oceanospirillales							135620.0	Oceanospirillaceae							196078.0	Allopseudospirillum							64971.0	Allopseudospirillum japonicum								
+ALAKEQGISGYTSLK	False	285258	Tenacibaculum lutimaris	species	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae							104267.0	Tenacibaculum							285258.0	Tenacibaculum lutimaris								
+ADAHITSNVEANK	False	31989	Paracoccaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae																								
+EDLKDDQK	False	2759	Eukaryota	domain	2759.0	Eukaryota																																																						
+GMRMAGRMGGDK	False	976	Bacteroidota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota																																												
+WESGYNTR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+SSDLNKMAR	False	181472	Salarias fasciatus	species	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	7898.0	Actinopterygii	186623.0	Actinopteri	41665.0	Neopterygii			1489921.0	Blenniiformes	56717.0	Blennioidei					56718.0	Blenniidae	703913.0	Salariinae					94311.0	Salarias							181472.0	Salarias fasciatus								
+GMVAAWSQR	False	314295	Hominoidea	superfamily	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes	314295.0	Hominoidea																										
+ANYDAAVAR	False	2	Bacteria	domain	2.0	Bacteria																																																						
+SNMSGLIGR	False	2811233	Amphritea pacifica	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria					135619.0	Oceanospirillales							135620.0	Oceanospirillaceae							515417.0	Amphritea							2811233.0	Amphritea pacifica								
+SVDQPVQTGLK	False	1	root	no rank																																																								
+VVDALGNAIDGK	False	1	root	no rank																																																								
+SVDQPVQTGIK	False	1	root	no rank																																																								
+FQQATGQMENTSR	False	31989	Paracoccaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae																								
+GAFTEEQAEEK	False	49546	Flavobacteriaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae																								
+DATAGIYGVR	False	976	Bacteroidota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota																																												
+YVAAPVNVHR	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+IAATRYMKR	False	1	root	no rank																																																								
+HALKGAGTNEK	False	8287	Sarcopterygii	superclass	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii																																								
+EACVHKILR	False	207598	Homininae	subfamily	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes	314295.0	Hominoidea	9604.0	Hominidae	207598.0	Homininae																						
+NVVIRSEER	False	3726	Raphanus sativus	species	2759.0	Eukaryota			33090.0	Viridiplantae					35493.0	Streptophyta	131221.0	Streptophytina			3398.0	Magnoliopsida					3699.0	Brassicales							3700.0	Brassicaceae			981071.0	Brassiceae			3725.0	Raphanus							3726.0	Raphanus sativus								
+NAGVDGSVVVGK	False	1	root	no rank																																																								
+VVAADARMPR	False	3379134	Pseudomonadati	kingdom	2.0	Bacteria			3379134.0	Pseudomonadati																																																		
+VVAADSRMPR	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+KDRVEEIGR	False	1	root	no rank																																																								
+EQIKNLNSR	False	1	root	no rank																																																								
+LDELRDEGK	False	1	root	no rank																																																								
+ELNDMAATLSK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+CGSPDGYLK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+TAEDYLGHEVK	False	1	root	no rank																																																								
+DRVDDALNSTR	False	1	root	no rank																																																								
+SEPTAAALAYGLDK	False	1	root	no rank																																																								
+AFGSPTITK	False	3379134	Pseudomonadati	kingdom	2.0	Bacteria			3379134.0	Pseudomonadati																																																		
+SLKEMVAK	False	1	root	no rank																																																								
+AGELKFEK	False	1	root	no rank																																																								
+YGMWTIKAK	False	314146	Euarchontoglires	superorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires																																		
+SDMNVIAKDAEMKLGDMK	False	2563896	Candidatus Pelagibacter giovannonii	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter							2563896.0	Candidatus Pelagibacter giovannonii								
+CGGEPKPSSQWQGENINR	False	2854170	Roseobacteraceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							2854170.0	Roseobacteraceae																								
+GLNFGMDLTK	False	976	Bacteroidota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota																																												
+QCLRIFGSYDPRR	False	207598	Homininae	subfamily	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes	314295.0	Hominoidea	9604.0	Hominidae	207598.0	Homininae																						
+SLKTADAGYLTRR	False	1	root	no rank																																																								
+YTFVVNPKANK	False	1678	Bifidobacterium	genus	2.0	Bacteria			1783272.0	Bacillati					201174.0	Actinomycetota					1760.0	Actinomycetes					85004.0	Bifidobacteriales							31953.0	Bifidobacteriaceae							1678.0	Bifidobacterium																
+ANYSMEFAKYTAAPR	False	1125411	Candidatus Pseudothioglobus singularis PS1	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria													3399801.0	Candidatus Pseudothioglobaceae							2841677.0	Candidatus Pseudothioglobus							1427364.0	Candidatus Pseudothioglobus singularis			1125411.0	Candidatus Pseudothioglobus singularis PS1				
+ELSELNNQNSSDLEK	False	198252	Candidatus Pelagibacter communis	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter							198252.0	Candidatus Pelagibacter communis								
+TAGGIIIPDTAQEKPQEGK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+EAKELVDGAPSTLKEAAPK	False	1	root	no rank																																																								
+EAKELVDGAPSTIKEAAPK	False	1	root	no rank																																																								
+FAAFIDKVRFLEQQNK	False	89593	Craniata	subphylum	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata																																										
+VSFELEKGMK	False	976	Bacteroidota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota																																												
+RITIDEHSGR	False	3076534	Asprobacillus argus	species	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae							3160926.0	Asprobacillus							3076534.0	Asprobacillus argus								
+KDVDTAFLMK	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+LYEMLESGELK	False	1	root	no rank																																																								
+RNIADTGILPDR	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+RNLADTGILPDR	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+DTVTTTCTGVEMFR	False	1	root	no rank																																																								
+AAFAGESQANRR	False	1	root	no rank																																																								
+SSFDEAIQPGVK	False	2691042	Kangsaoukella pontilimi	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae							2888275.0	Kangsaoukella							2691042.0	Kangsaoukella pontilimi								
+VGAGSEIEMKEK	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+VGAGSELEMKEK	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+TLSENRAEETK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+SDQSRLDSELK	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+GALHNYKMTDK	False	314295	Hominoidea	superfamily	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes	314295.0	Hominoidea																										
+CDLAARTVESR	False	1	root	no rank																																																								
+GLAAATLYGTQGR	False	49546	Flavobacteriaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae																								
+SVMCIKVLGGSK	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+ARLEGEIATYR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+TKYNALKTPDK	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+EAKGLVDDAPSAIK	False	49546	Flavobacteriaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae																								
+TAGGIIIPDTAQEK	False	1	root	no rank																																																								
+NYTDNELEKITRR	False	33208	Metazoa	kingdom	2759.0	Eukaryota			33208.0	Metazoa																																																		
+VDGVRVVNMKGK	False	1	root	no rank																																																								
+SELDVVEGMQFDR	False	3379134	Pseudomonadati	kingdom	2.0	Bacteria			3379134.0	Pseudomonadati																																																		
+YATAEFSTYQTSR	False	1125411	Candidatus Pseudothioglobus singularis PS1	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria													3399801.0	Candidatus Pseudothioglobaceae							2841677.0	Candidatus Pseudothioglobus							1427364.0	Candidatus Pseudothioglobus singularis			1125411.0	Candidatus Pseudothioglobus singularis PS1				
+MSGIALSRLAQER	False	89593	Craniata	subphylum	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata																																										
+VAPGVIERK	False	2	Bacteria	domain	2.0	Bacteria																																																						
+VIPGLADRK	False	370038	Oceanidesulfovibrio marinus	species	2.0	Bacteria			3379134.0	Pseudomonadati					200940.0	Thermodesulfobacteriota					3031449.0	Desulfovibrionia					213115.0	Desulfovibrionales							194924.0	Desulfovibrionaceae							2905722.0	Oceanidesulfovibrio							370038.0	Oceanidesulfovibrio marinus								
+LNVITVGPR	False	8287	Sarcopterygii	superclass	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii																																								
+ADYDLAVQKIQGEQK	False	1	root	no rank																																																								
+LGTYNPLLAKDSEER	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+MADLNAYDLDQAVK	False	904708	Arenicella	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria					1617890.0	Arenicellales							1617891.0	Arenicellaceae							904708.0	Arenicella																
+MSCRSYRVSSGHR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+LYPIANGNNQSPVDIK	False	314146	Euarchontoglires	superorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires																																		
+LSGQTIEVTSEYLFR	False	1	root	no rank																																																								
+TVDMESTEVFTK	False	27592	Bovinae	subfamily	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314145.0	Laurasiatheria	91561.0	Artiodactyla	9845.0	Ruminantia	35500.0	Pecora			9895.0	Bovidae	27592.0	Bovinae																						
+IRDWYQRQSPTSPER	False	35500	Pecora	infraorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314145.0	Laurasiatheria	91561.0	Artiodactyla	9845.0	Ruminantia	35500.0	Pecora																												
+SAMPEGYVQERTIFFK	False	1	root	no rank																																																								
+TEPEMLRTPNFGRK	False	2844864	Thalassobaculaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204441.0	Rhodospirillales							2844864.0	Thalassobaculaceae																								
+EISEEQNRLRK	False	415001	Puniceicoccales	order	2.0	Bacteria			3379134.0	Pseudomonadati					74201.0	Verrucomicrobiota					414999.0	Opitutia					415001.0	Puniceicoccales																																
+RTKEEINELNR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+ESEIIDLGVELGFVEK	False	1125411	Candidatus Pseudothioglobus singularis PS1	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria													3399801.0	Candidatus Pseudothioglobaceae							2841677.0	Candidatus Pseudothioglobus							1427364.0	Candidatus Pseudothioglobus singularis			1125411.0	Candidatus Pseudothioglobus singularis PS1				
+VDVDANQEFAAKYGVR	False	49546	Flavobacteriaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae																								
+KDVDGAYMTKVDLQAK	False	8287	Sarcopterygii	superclass	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii																																								
+SGTECGIGVLNYK	False	1	root	no rank																																																								
+YIFGYAGPDDR	False	1470561	Boseongicola aestuarii	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae							1648497.0	Boseongicola							1470561.0	Boseongicola aestuarii								
+NPPTGDLADMAR	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+YAMEAMVDALK	False	1	root	no rank																																																								
+GPIGEKERMAIHR	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+IRLEGHADERGTR	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+RENTQQHITARR	False	314293	Simiiformes	infraorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes																												
+DMGKLMGVLKSK	False	1229156	Roseovarius aquimarinus	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							2854170.0	Roseobacteraceae							74030.0	Roseovarius							1229156.0	Roseovarius aquimarinus								
+TGLIDAAEFNNPTSDSQFGMQDVSK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+DSEDRVQLNMER	False	31989	Paracoccaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae																								
+GGDDLDPNYVLSSR	False	1	root	no rank																																																								
+ECETGYNTEKGVECYESLK	False	1631240	Sedimentitalea todarodis	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae							1541818.0	Sedimentitalea							1631240.0	Sedimentitalea todarodis								
+VLDSSTQEIVNTAKR	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+EQGYDVQFVNWR	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+EQYEAMAEKNRR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+SSMTLGAGGSSPSHKH	False	9606	Homo sapiens	species	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes	314295.0	Hominoidea	9604.0	Hominidae	207598.0	Homininae					9605.0	Homo							9606.0	Homo sapiens								
+AFTECCVVASQLR	False	314293	Simiiformes	infraorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes																												
+NPIPPTIWSYNDDVK	False	356	Hyphomicrobiales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					356.0	Hyphomicrobiales																																
+GMGELHLDIIVDRMK	False	1	root	no rank																																																								
+ENIQNATNGKVYVK	False	28211	Alphaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria																																						
+YVQGWTKPICIGR	False	1	root	no rank																																																								
+ENLKAAQEEYVKR	False	33208	Metazoa	kingdom	2759.0	Eukaryota			33208.0	Metazoa																																																		
+EQVGTFTIEGELR	False	49546	Flavobacteriaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae																								
+GQKVGEFSGANKEK	False	2759	Eukaryota	domain	2759.0	Eukaryota																																																						
+KSREQFQLSSYK	False	976	Bacteroidota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota																																												
+KNHEEEVNSLR	False	8287	Sarcopterygii	superclass	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii																																								
+GGSLTILATALTETGSK	False	1	root	no rank																																																								
+GSNDRAYQQNRR	False	1	root	no rank																																																								
+KDQGGYTMHQDQEGDTDAGLK	False	207598	Homininae	subfamily	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes	314295.0	Hominoidea	9604.0	Hominidae	207598.0	Homininae																						
+SLHTLFGDELCKVASLR	False	1	root	no rank																																																								
+KAFVFPKESDTSYVSLK	False	314295	Hominoidea	superfamily	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes	314295.0	Hominoidea																										
+VNPTVFFDIAVDGEPLGR	False	2759	Eukaryota	domain	2759.0	Eukaryota																																																						
+GRMLEGPQTWHGDLIPQR	False	198252	Candidatus Pelagibacter communis	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter							198252.0	Candidatus Pelagibacter communis								
+EACFAVEGPKLVVSTQTALA	False	27592	Bovinae	subfamily	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314145.0	Laurasiatheria	91561.0	Artiodactyla	9845.0	Ruminantia	35500.0	Pecora			9895.0	Bovidae	27592.0	Bovinae																						
+IINEPTAAALAYGLDKEGGK	False	31989	Paracoccaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae																								
+FVRYEVGEGIEKK	False	1	root	no rank																																																								
+AEQIYYIGDLIQK	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+VRKDSGITSTSQFK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+SNNAPNIAIFPQPGLAADMAK	False	666509	Planktomarina temperata RCA23	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae							1284657.0	Planktomarina							1284658.0	Planktomarina temperata			666509.0	Planktomarina temperata RCA23				
+YDPSLKPLSVSYDQATSLR	False	314293	Simiiformes	infraorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes																												
+IALTSNAAPTDAQR	False	1	root	no rank																																																								
+ALEESNYELEGK	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+SALAMRWLVDYSR	False	1706371	Cellvibrionaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria					1706369.0	Cellvibrionales							1706371.0	Cellvibrionaceae																								
+FCDPAYDAMIDELAR	False	1402135	Pseudosulfitobacter pseudonitzschiae	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							2854170.0	Roseobacteraceae							2854186.0	Pseudosulfitobacter							1402135.0	Pseudosulfitobacter pseudonitzschiae								
+SVDQPVQTGIKAIDSMVPIGR	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+YSQAVPAVTEGPIPEVLK	False	207598	Homininae	subfamily	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes	314295.0	Hominoidea	9604.0	Hominidae	207598.0	Homininae																						
+QKALDAALGQIERQFGK	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+GTMEVLMDAKGVNNSFFK	False	314261	Candidatus Pelagibacter ubique HTCC1002	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter							198252.0	Candidatus Pelagibacter communis			314261.0	Candidatus Pelagibacter ubique HTCC1002				
+DAGLSSGDVDEVILVGGQTR	False	1	root	no rank																																																								
+NMPEKMEIK	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+LFAYPDTHR	False	1	root	no rank																																																								
+LRARNAGYMMR	False	1470561	Boseongicola aestuarii	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae							1648497.0	Boseongicola							1470561.0	Boseongicola aestuarii								
+GMRMAGQMGNER	False	3379134	Pseudomonadati	kingdom	2.0	Bacteria			3379134.0	Pseudomonadati																																																		
+AQIESSTSDYDK	False	1	root	no rank																																																								
+GGNVMASTGNDGYQK	False	3075595	Autumnicola tepida	species	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae							3160927.0	Autumnicola							3075595.0	Autumnicola tepida								
+SKAEAEAWYQCR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+TGEAIQIK	False	1	root	no rank																																																								
+AVKEGIDK	False	1	root	no rank																																																								
+LIQDKDK	False	1	root	no rank																																																								
+LLKENDK	False	1	root	no rank																																																								
+SDLNVIAK	False	1	root	no rank																																																								
+GVAKEDIK	False	1	root	no rank																																																								
+QKALDAALGQIER	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+IKNRYFPAFEK	False	314293	Simiiformes	infraorder	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes																												
+VDVDANQEFAAK	False	49546	Flavobacteriaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae																								
+GTGNSEVIMDRK	False	1	root	no rank																																																								
+SATIDALDMTPR	False	1125411	Candidatus Pseudothioglobus singularis PS1	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria													3399801.0	Candidatus Pseudothioglobaceae							2841677.0	Candidatus Pseudothioglobus							1427364.0	Candidatus Pseudothioglobus singularis			1125411.0	Candidatus Pseudothioglobus singularis PS1				
+ARFDQAQQAAYQEMQK	False	52959	Polaribacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae							52959.0	Polaribacter																
+VAVTYTNNDYGK	False	28211	Alphaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria																																						
+IEAGIPEDDPR	False	1	root	no rank																																																								
+ADKPAAITDK	False	286	Pseudomonas	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria					72274.0	Pseudomonadales							135621.0	Pseudomonadaceae							286.0	Pseudomonas																
+KLLEGEECR	False	89593	Craniata	subphylum	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata																																										
+SPTIQQLVR	False	797122	Kipferlia bialata	species	2759.0	Eukaryota									207245.0	Fornicata																											797121.0	Kipferlia							797122.0	Kipferlia bialata								
+LSTPAVINAR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+NPQTGEPIQIK	False	3379134	Pseudomonadati	kingdom	2.0	Bacteria			3379134.0	Pseudomonadati																																																		
+MVRFVRASMK	False	28211	Alphaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria																																						
+NEISLPEGPLR	False	1	root	no rank																																																								
+AISSLSSLK	False	1	root	no rank																																																								
+LSINRFR	False	1	root	no rank																																																								
+VLVEPLQAETK	False	2782231	Kaistella	genus	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							2762318.0	Weeksellaceae							2782231.0	Kaistella																
+VIQPAIEETVK	False	1	root	no rank																																																								
+TSELDKIGR	False	3136731	Salinicoccus bachuensis	species	2.0	Bacteria			1783272.0	Bacillati					1239.0	Bacillota					91061.0	Bacilli					1385.0	Bacillales							90964.0	Staphylococcaceae							45669.0	Salinicoccus							3136731.0	Salinicoccus bachuensis								
+QALNMAINK	False	2	Bacteria	domain	2.0	Bacteria																																																						
+VTLDDLGSAK	False	2	Bacteria	domain	2.0	Bacteria																																																						
+TKSFISAASFQETTK	False	1	root	no rank																																																								
+MQQLNPSEISEIIK	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+SLTGVFPQSFR	False	3379134	Pseudomonadati	kingdom	2.0	Bacteria			3379134.0	Pseudomonadati																																																		
+ARVEDALHATR	False	1	root	no rank																																																								
+GEHALKDARNK	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+IVEEEILER	False	1	root	no rank																																																								
+LVEEEILER	False	1	root	no rank																																																								
+ELVDGAPSTIK	False	2	Bacteria	domain	2.0	Bacteria																																																						
+ELVDGAPSTLK	False	2	Bacteria	domain	2.0	Bacteria																																																						
+DSGVEVVVGLR	False	2	Bacteria	domain	2.0	Bacteria																																																						
+AYNTVVPSSGK	False	1	root	no rank																																																								
+KIEFSVEDR	False	151549	Eumeta japonica	species	2759.0	Eukaryota			33208.0	Metazoa					6656.0	Arthropoda	6960.0	Hexapoda			50557.0	Insecta	7496.0	Pterygota	85604.0	Amphiesmenoptera	7088.0	Lepidoptera	41191.0	Glossata	41196.0	Neolepidoptera	41011.0	Tineoidea	93884.0	Psychidae	262181.0	Oiketicinae					151548.0	Eumeta							151549.0	Eumeta japonica								
+EIAEAYLGEK	False	2759	Eukaryota	domain	2759.0	Eukaryota																																																						
+AGEAAKDYGLK	False	1	root	no rank																																																								
+TLQDYNIQK	False	1	root	no rank																																																								
+SVAAAVFGDASK	False	357804	Psychromonas ingrahamii 37	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria					135622.0	Alteromonadales							267894.0	Psychromonadaceae							67572.0	Psychromonas							357794.0	Psychromonas ingrahamii			357804.0	Psychromonas ingrahamii 37				
+GTGEALTNAGLVGSASYENMSGGGGGK	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+TAVISTINGDSNVPFYK	False	1	root	no rank																																																								
+ATCSCGNVIETKSTLGK	False	1641715	Sinobacterium norvegicum	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria					1706369.0	Cellvibrionales							1706375.0	Spongiibacteraceae							1434044.0	Sinobacterium							1641715.0	Sinobacterium norvegicum								
+GMDITITTTAK	False	1236	Gammaproteobacteria	class	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria																																						
+TRSEERFSR	False	37863	Steinernema glaseri	species	2759.0	Eukaryota			33208.0	Metazoa					6231.0	Nematoda					119089.0	Chromadorea					6236.0	Rhabditida	6300.0	Tylenchina	2082223.0	Panagrolaimomorpha	2082224.0	Strongyloidoidea	33253.0	Steinernematidae							34507.0	Steinernema							37863.0	Steinernema glaseri								
+VGYQVDGDTKTR	False	52959	Polaribacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae							52959.0	Polaribacter																
+KGFGFITPDDGGK	False	1	root	no rank																																																								
+QAQDLARSYGIPYIETSAK	False	1	root	no rank																																																								
+CQYETLVENNRR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+LTEWTSSNVMEER	False	9005	Phasianidae	family	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	8782.0	Aves			1549675.0	Galloanserae	8976.0	Galliformes							9005.0	Phasianidae																								
+RDDGSWEVIEGYR	False	8287	Sarcopterygii	superclass	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii																																								
+MSEEQSINIDSRK	False	1	root	no rank																																																								
+ERFTALQSGEIDMLSR	False	3379134	Pseudomonadati	kingdom	2.0	Bacteria			3379134.0	Pseudomonadati																																																		
+KVEFVTGDTQTKSDAAR	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+IAAKAAVKYIQDMGDDK	False	1125411	Candidatus Pseudothioglobus singularis PS1	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria													3399801.0	Candidatus Pseudothioglobaceae							2841677.0	Candidatus Pseudothioglobus							1427364.0	Candidatus Pseudothioglobus singularis			1125411.0	Candidatus Pseudothioglobus singularis PS1				
+FRAPPGMVGQAYK	False	666509	Planktomarina temperata RCA23	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales							31989.0	Paracoccaceae							1284657.0	Planktomarina							1284658.0	Planktomarina temperata			666509.0	Planktomarina temperata RCA23				
+EAVSKDEAEGFKK	False	1	root	no rank																																																								
+TTPSIVAFTESER	False	204455	Rhodobacterales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					204455.0	Rhodobacterales																																
+SFKLLDQMETPL	False	9604	Hominidae	family	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes	314295.0	Hominoidea	9604.0	Hominidae																								
+FIDVLEPAEEPTK	False	198251	Candidatus Pelagibacter	genus	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter																
+VLQNDFGVQPER	False	1	root	no rank																																																								
+EAERQRIDAEGK	False	49546	Flavobacteriaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae																								
+GVMMKNHLAGGVR	False	49546	Flavobacteriaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae																								
+LLQKCDYDVDK	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+NVKGISEETTTGVHR	False	3379134	Pseudomonadati	kingdom	2.0	Bacteria			3379134.0	Pseudomonadati																																																		
+EGIKNVAAGANPMDLK	False	1	root	no rank																																																								
+EGLKNVAAGANPMDLK	False	1	root	no rank																																																								
+DVEVEGNNFVIDGK	False	1	root	no rank																																																								
+QVDYVIPANDDASK	False	49546	Flavobacteriaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae																								
+MKNGTLPMPAINVNDSVTK	False	976	Bacteroidota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota																																												
+LGAEEVTADIPNVSESALSK	False	1125411	Candidatus Pseudothioglobus singularis PS1	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria													3399801.0	Candidatus Pseudothioglobaceae							2841677.0	Candidatus Pseudothioglobus							1427364.0	Candidatus Pseudothioglobus singularis			1125411.0	Candidatus Pseudothioglobus singularis PS1				
+LGSEEITSDIPNVGESALAK	False	135619	Oceanospirillales	order	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria					135619.0	Oceanospirillales																																
+NMADSLVHSTKQSLEELK	False	1125411	Candidatus Pseudothioglobus singularis PS1	strain	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					1236.0	Gammaproteobacteria													3399801.0	Candidatus Pseudothioglobaceae							2841677.0	Candidatus Pseudothioglobus							1427364.0	Candidatus Pseudothioglobus singularis			1125411.0	Candidatus Pseudothioglobus singularis PS1				
+LASDDFRTKYETEVSLR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+DAGMNGLDEGQALTFDVEDGPK	False	198252	Candidatus Pelagibacter communis	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter							198252.0	Candidatus Pelagibacter communis								
+KVLADLAMNNPEAFK	False	976	Bacteroidota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota																																												
+ADVEGYNDVASVFR	False	1224	Pseudomonadota	phylum	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota																																												
+ALSAYMDARNTRDFK	False	1	root	no rank																																																								
+MEFPEPVIAVAVEPK	False	2	Bacteria	domain	2.0	Bacteria																																																						
+INDISHTQSVSSKQK	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+CQYVTEKVLAAVYK	False	1	root	no rank																																																								
+VGEEVEIVGIRDTQK	False	3379134	Pseudomonadati	kingdom	2.0	Bacteria			3379134.0	Pseudomonadati																																																		
+SQYEALVETNRR	False	40674	Mammalia	class	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia																																						
+QEELCLARQYR	False	33208	Metazoa	kingdom	2759.0	Eukaryota			33208.0	Metazoa																																																		
+SDLIDAMAEHAGITKAAAK	False	49546	Flavobacteriaceae	family	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae																								
+SDLIDAMAEHAGITKAASK	False	1495645	Bizionia arctica	species	2.0	Bacteria			3379134.0	Pseudomonadati					976.0	Bacteroidota					117743.0	Flavobacteriia					200644.0	Flavobacteriales							49546.0	Flavobacteriaceae							283785.0	Bizionia							1495645.0	Bizionia arctica								
+AQEGLRPGTLCTVAGWGR	False	9606	Homo sapiens	species	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes	314295.0	Hominoidea	9604.0	Hominidae	207598.0	Homininae					9605.0	Homo							9606.0	Homo sapiens								
+LGLDNDWSLRIIK	False	1	root	no rank																																																								
+SVDVVEGMQFDR	False	1	root	no rank																																																								
+RSLGSLTIAEPAMIAECK	False	9606	Homo sapiens	species	2759.0	Eukaryota			33208.0	Metazoa					7711.0	Chordata	89593.0	Craniata	8287.0	Sarcopterygii	40674.0	Mammalia			314146.0	Euarchontoglires	9443.0	Primates	376913.0	Haplorrhini	314293.0	Simiiformes	314295.0	Hominoidea	9604.0	Hominidae	207598.0	Homininae					9605.0	Homo							9606.0	Homo sapiens								
+NDDFVSFAKELSELNNQNSSDLEK	False	198252	Candidatus Pelagibacter communis	species	2.0	Bacteria			3379134.0	Pseudomonadati					1224.0	Pseudomonadota					28211.0	Alphaproteobacteria					54526.0	Candidatus Pelagibacterales							1655514.0	Candidatus Pelagibacteraceae							198251.0	Candidatus Pelagibacter							198252.0	Candidatus Pelagibacter communis								
