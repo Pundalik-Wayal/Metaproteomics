@@ -1,0 +1,531 @@
+#aspect	go_id	description
+biological_process	GO:0000027	ribosomal large subunit assembly
+biological_process	GO:0000082	G1/S transition of mitotic cell cycle
+biological_process	GO:0000086	G2/M transition of mitotic cell cycle
+biological_process	GO:0000103	sulfate assimilation
+biological_process	GO:0000122	negative regulation of transcription from RNA polymerase II promoter
+biological_process	GO:0000160	phosphorelay signal transduction system
+biological_process	GO:0000165	MAPK cascade
+biological_process	GO:0000184	nuclear-transcribed mRNA catabolic process, nonsense-mediated decay
+biological_process	GO:0000186	activation of MAPKK activity
+biological_process	GO:0000187	activation of MAPK activity
+biological_process	GO:0000209	protein polyubiquitination
+biological_process	GO:0000278	mitotic cell cycle
+biological_process	GO:0000288	nuclear-transcribed mRNA catabolic process, deadenylation-dependent decay
+biological_process	GO:0000423	macromitophagy
+biological_process	GO:0000715	nucleotide-excision repair, DNA damage recognition
+biological_process	GO:0000724	double-strand break repair via homologous recombination
+biological_process	GO:0000738	DNA catabolic process, exonucleolytic
+biological_process	GO:0001123	transcription initiation from bacterial-type RNA polymerase promoter
+biological_process	GO:0001522	pseudouridine synthesis
+biological_process	GO:0001654	eye development
+biological_process	GO:0001887	selenium compound metabolic process
+biological_process	GO:0001895	retina homeostasis
+biological_process	GO:0002218	activation of innate immune response
+biological_process	GO:0002223	stimulatory C-type lectin receptor signaling pathway
+biological_process	GO:0002224	toll-like receptor signaling pathway
+biological_process	GO:0002230	positive regulation of defense response to virus by host
+biological_process	GO:0002474	antigen processing and presentation of peptide antigen via MHC class I
+biological_process	GO:0002479	antigen processing and presentation of exogenous peptide antigen via MHC class I, TAP-dependent
+biological_process	GO:0002755	MyD88-dependent toll-like receptor signaling pathway
+biological_process	GO:0002756	MyD88-independent toll-like receptor signaling pathway
+biological_process	GO:0005975	carbohydrate metabolic process
+biological_process	GO:0005978	glycogen biosynthetic process
+biological_process	GO:0005991	trehalose metabolic process
+biological_process	GO:0006002	fructose 6-phosphate metabolic process
+biological_process	GO:0006006	glucose metabolic process
+biological_process	GO:0006024	glycosaminoglycan biosynthetic process
+biological_process	GO:0006096	glycolytic process
+biological_process	GO:0006099	tricarboxylic acid cycle
+biological_process	GO:0006139	nucleobase-containing compound metabolic process
+biological_process	GO:0006183	GTP biosynthetic process
+biological_process	GO:0006207	'de novo' pyrimidine nucleobase biosynthetic process
+biological_process	GO:0006228	UTP biosynthetic process
+biological_process	GO:0006241	CTP biosynthetic process
+biological_process	GO:0006260	DNA replication
+biological_process	GO:0006261	DNA-dependent DNA replication
+biological_process	GO:0006265	DNA topological change
+biological_process	GO:0006270	DNA replication initiation
+biological_process	GO:0006272	leading strand elongation
+biological_process	GO:0006279	premeiotic DNA replication
+biological_process	GO:0006281	DNA repair
+biological_process	GO:0006283	transcription-coupled nucleotide-excision repair
+biological_process	GO:0006284	base-excision repair
+biological_process	GO:0006289	nucleotide-excision repair
+biological_process	GO:0006297	nucleotide-excision repair, DNA gap filling
+biological_process	GO:0006302	double-strand break repair
+biological_process	GO:0006303	double-strand break repair via nonhomologous end joining
+biological_process	GO:0006310	DNA recombination
+biological_process	GO:0006334	nucleosome assembly
+biological_process	GO:0006351	transcription, DNA-templated
+biological_process	GO:0006352	DNA-templated transcription, initiation
+biological_process	GO:0006353	DNA-templated transcription, termination
+biological_process	GO:0006355	regulation of transcription, DNA-templated
+biological_process	GO:0006364	rRNA processing
+biological_process	GO:0006367	transcription initiation from RNA polymerase II promoter
+biological_process	GO:0006396	RNA processing
+biological_process	GO:0006402	mRNA catabolic process
+biological_process	GO:0006412	translation
+biological_process	GO:0006413	translational initiation
+biological_process	GO:0006414	translational elongation
+biological_process	GO:0006415	translational termination
+biological_process	GO:0006417	regulation of translation
+biological_process	GO:0006457	protein folding
+biological_process	GO:0006464	cellular protein modification process
+biological_process	GO:0006511	ubiquitin-dependent protein catabolic process
+biological_process	GO:0006515	misfolded or incompletely synthesized protein catabolic process
+biological_process	GO:0006520	cellular amino acid metabolic process
+biological_process	GO:0006614	SRP-dependent cotranslational protein targeting to membrane
+biological_process	GO:0006633	fatty acid biosynthetic process
+biological_process	GO:0006662	glycerol ether metabolic process
+biological_process	GO:0006730	one-carbon metabolic process
+biological_process	GO:0006810	transport
+biological_process	GO:0006865	amino acid transport
+biological_process	GO:0006886	intracellular protein transport
+biological_process	GO:0006909	phagocytosis
+biological_process	GO:0006914	autophagy
+biological_process	GO:0006915	apoptotic process
+biological_process	GO:0006950	response to stress
+biological_process	GO:0006952	defense response
+biological_process	GO:0006977	DNA damage response, signal transduction by p53 class mediator resulting in cell cycle arrest
+biological_process	GO:0007004	telomere maintenance via telomerase
+biological_process	GO:0007010	cytoskeleton organization
+biological_process	GO:0007017	microtubule-based process
+biological_process	GO:0007062	sister chromatid cohesion
+biological_process	GO:0007064	mitotic sister chromatid cohesion
+biological_process	GO:0007067	mitotic nuclear division
+biological_process	GO:0007141	male meiosis I
+biological_process	GO:0007144	female meiosis I
+biological_process	GO:0007155	cell adhesion
+biological_process	GO:0007165	signal transduction
+biological_process	GO:0007166	cell surface receptor signaling pathway
+biological_process	GO:0007173	epidermal growth factor receptor signaling pathway
+biological_process	GO:0007179	transforming growth factor beta receptor signaling pathway
+biological_process	GO:0007219	Notch signaling pathway
+biological_process	GO:0007220	Notch receptor processing
+biological_process	GO:0007249	I-kappaB kinase/NF-kappaB signaling
+biological_process	GO:0007250	activation of NF-kappaB-inducing kinase activity
+biological_process	GO:0007254	JNK cascade
+biological_process	GO:0007264	small GTPase mediated signal transduction
+biological_process	GO:0007265	Ras protein signal transduction
+biological_process	GO:0007411	axon guidance
+biological_process	GO:0007613	memory
+biological_process	GO:0007623	circadian rhythm
+biological_process	GO:0008284	positive regulation of cell proliferation
+biological_process	GO:0008286	insulin receptor signaling pathway
+biological_process	GO:0008340	determination of adult lifespan
+biological_process	GO:0008360	regulation of cell shape
+biological_process	GO:0008543	fibroblast growth factor receptor signaling pathway
+biological_process	GO:0008584	male gonad development
+biological_process	GO:0008585	female gonad development
+biological_process	GO:0008643	carbohydrate transport
+biological_process	GO:0008654	phospholipid biosynthetic process
+biological_process	GO:0009058	biosynthetic process
+biological_process	GO:0009086	methionine biosynthetic process
+biological_process	GO:0009088	threonine biosynthetic process
+biological_process	GO:0009089	lysine biosynthetic process via diaminopimelate
+biological_process	GO:0009097	isoleucine biosynthetic process
+biological_process	GO:0009099	valine biosynthetic process
+biological_process	GO:0009166	nucleotide catabolic process
+biological_process	GO:0009228	thiamine biosynthetic process
+biological_process	GO:0009231	riboflavin biosynthetic process
+biological_process	GO:0009252	peptidoglycan biosynthetic process
+biological_process	GO:0009255	Entner-Doudoroff pathway through 6-phosphogluconate
+biological_process	GO:0009267	cellular response to starvation
+biological_process	GO:0009435	NAD biosynthetic process
+biological_process	GO:0010467	gene expression
+biological_process	GO:0010803	regulation of tumor necrosis factor-mediated signaling pathway
+biological_process	GO:0010939	regulation of necrotic cell death
+biological_process	GO:0010964	regulation of chromatin silencing by small RNA
+biological_process	GO:0010992	ubiquitin homeostasis
+biological_process	GO:0012501	programmed cell death
+biological_process	GO:0015012	heparan sulfate proteoglycan biosynthetic process
+biological_process	GO:0015734	taurine transport
+biological_process	GO:0015753	D-xylose transport
+biological_process	GO:0015833	peptide transport
+biological_process	GO:0015969	guanosine tetraphosphate metabolic process
+biological_process	GO:0015986	ATP synthesis coupled proton transport
+biological_process	GO:0015991	ATP hydrolysis coupled proton transport
+biological_process	GO:0016032	viral process
+biological_process	GO:0016042	lipid catabolic process
+biological_process	GO:0016197	endosomal transport
+biological_process	GO:0016226	iron-sulfur cluster assembly
+biological_process	GO:0016236	macroautophagy
+biological_process	GO:0016259	selenocysteine metabolic process
+biological_process	GO:0016567	protein ubiquitination
+biological_process	GO:0017148	negative regulation of translation
+biological_process	GO:0019058	viral life cycle
+biological_process	GO:0019062	virion attachment to host cell
+biological_process	GO:0019068	virion assembly
+biological_process	GO:0019079	viral genome replication
+biological_process	GO:0019082	viral protein processing
+biological_process	GO:0019083	viral transcription
+biological_process	GO:0019221	cytokine-mediated signaling pathway
+biological_process	GO:0019685	photosynthesis, dark reaction
+biological_process	GO:0019700	organic phosphonate catabolic process
+biological_process	GO:0019836	hemolysis by symbiont of host erythrocytes
+biological_process	GO:0019985	translesion synthesis
+biological_process	GO:0021888	hypothalamus gonadotrophin-releasing hormone neuron development
+biological_process	GO:0030048	actin filament-based movement
+biological_process	GO:0030261	chromosome condensation
+biological_process	GO:0030512	negative regulation of transforming growth factor beta receptor signaling pathway
+biological_process	GO:0031145	anaphase-promoting complex-dependent catabolic process
+biological_process	GO:0031398	positive regulation of protein ubiquitination
+biological_process	GO:0031564	transcription antitermination
+biological_process	GO:0031573	intra-S DNA damage checkpoint
+biological_process	GO:0032479	regulation of type I interferon production
+biological_process	GO:0032480	negative regulation of type I interferon production
+biological_process	GO:0032481	positive regulation of type I interferon production
+biological_process	GO:0032784	regulation of DNA-templated transcription, elongation
+biological_process	GO:0033209	tumor necrosis factor-mediated signaling pathway
+biological_process	GO:0033314	mitotic DNA replication checkpoint
+biological_process	GO:0033554	cellular response to stress
+biological_process	GO:0033683	nucleotide-excision repair, DNA incision
+biological_process	GO:0034134	toll-like receptor 2 signaling pathway
+biological_process	GO:0034138	toll-like receptor 3 signaling pathway
+biological_process	GO:0034142	toll-like receptor 4 signaling pathway
+biological_process	GO:0034146	toll-like receptor 5 signaling pathway
+biological_process	GO:0034154	toll-like receptor 7 signaling pathway
+biological_process	GO:0034162	toll-like receptor 9 signaling pathway
+biological_process	GO:0034166	toll-like receptor 10 signaling pathway
+biological_process	GO:0034220	ion transmembrane transport
+biological_process	GO:0034641	cellular nitrogen compound metabolic process
+biological_process	GO:0035096	larval midgut cell programmed cell death
+biological_process	GO:0035419	activation of MAPK activity involved in innate immune response
+biological_process	GO:0035556	intracellular signal transduction
+biological_process	GO:0035666	TRIF-dependent toll-like receptor signaling pathway
+biological_process	GO:0035681	toll-like receptor 15 signaling pathway
+biological_process	GO:0035682	toll-like receptor 21 signaling pathway
+biological_process	GO:0035822	gene conversion
+biological_process	GO:0035872	nucleotide-binding domain, leucine rich repeat containing receptor signaling pathway
+biological_process	GO:0036068	light-independent chlorophyll biosynthetic process
+biological_process	GO:0036297	interstrand cross-link repair
+biological_process	GO:0038061	NIK/NF-kappaB signaling
+biological_process	GO:0038095	Fc-epsilon receptor signaling pathway
+biological_process	GO:0038123	toll-like receptor TLR1:TLR2 signaling pathway
+biological_process	GO:0038124	toll-like receptor TLR6:TLR2 signaling pathway
+biological_process	GO:0039520	induction by virus of host autophagy
+biological_process	GO:0039694	viral RNA genome replication
+biological_process	GO:0042026	protein refolding
+biological_process	GO:0042048	olfactory behavior
+biological_process	GO:0042059	negative regulation of epidermal growth factor receptor signaling pathway
+biological_process	GO:0042254	ribosome biogenesis
+biological_process	GO:0042276	error-prone translesion synthesis
+biological_process	GO:0042590	antigen processing and presentation of exogenous peptide antigen via MHC class I
+biological_process	GO:0042769	DNA damage response, detection of DNA damage
+biological_process	GO:0042777	plasma membrane ATP synthesis coupled proton transport
+biological_process	GO:0042787	protein ubiquitination involved in ubiquitin-dependent protein catabolic process
+biological_process	GO:0042916	alkylphosphonate transport
+biological_process	GO:0042981	regulation of apoptotic process
+biological_process	GO:0043065	positive regulation of apoptotic process
+biological_process	GO:0043066	negative regulation of apoptotic process
+biological_process	GO:0043123	positive regulation of I-kappaB kinase/NF-kappaB signaling
+biological_process	GO:0043488	regulation of mRNA stability
+biological_process	GO:0044267	cellular protein metabolic process
+biological_process	GO:0044281	small molecule metabolic process
+biological_process	GO:0045004	DNA replication proofreading
+biological_process	GO:0045087	innate immune response
+biological_process	GO:0045454	cell redox homeostasis
+biological_process	GO:0045471	response to ethanol
+biological_process	GO:0045596	negative regulation of cell differentiation
+biological_process	GO:0045892	negative regulation of transcription, DNA-templated
+biological_process	GO:0045944	positive regulation of transcription from RNA polymerase II promoter
+biological_process	GO:0046342	CDP-diacylglycerol catabolic process
+biological_process	GO:0046417	chorismate metabolic process
+biological_process	GO:0046470	phosphatidylcholine metabolic process
+biological_process	GO:0046718	viral entry into host cell
+biological_process	GO:0047497	mitochondrion transport along microtubule
+biological_process	GO:0048010	vascular endothelial growth factor receptor signaling pathway
+biological_process	GO:0048011	neurotrophin TRK receptor signaling pathway
+biological_process	GO:0048387	negative regulation of retinoic acid receptor signaling pathway
+biological_process	GO:0048515	spermatid differentiation
+biological_process	GO:0048538	thymus development
+biological_process	GO:0048794	swim bladder development
+biological_process	GO:0048812	neuron projection morphogenesis
+biological_process	GO:0050803	regulation of synapse structure or activity
+biological_process	GO:0050852	T cell receptor signaling pathway
+biological_process	GO:0051092	positive regulation of NF-kappaB transcription factor activity
+biological_process	GO:0051301	cell division
+biological_process	GO:0051321	meiotic cell cycle
+biological_process	GO:0051403	stress-activated MAPK cascade
+biological_process	GO:0051436	negative regulation of ubiquitin-protein ligase activity involved in mitotic cell cycle
+biological_process	GO:0051437	positive regulation of ubiquitin-protein ligase activity involved in regulation of mitotic cell cycle transition
+biological_process	GO:0051439	regulation of ubiquitin-protein ligase activity involved in mitotic cell cycle
+biological_process	GO:0051659	maintenance of mitochondrion location
+biological_process	GO:0051881	regulation of mitochondrial membrane potential
+biological_process	GO:0055085	transmembrane transport
+biological_process	GO:0060465	pharynx development
+biological_process	GO:0060612	adipose tissue development
+biological_process	GO:0060613	fat pad development
+biological_process	GO:0061024	membrane organization
+biological_process	GO:0061077	chaperone-mediated protein folding
+biological_process	GO:0061136	regulation of proteasomal protein catabolic process
+biological_process	GO:0061418	regulation of transcription from RNA polymerase II promoter in response to hypoxia
+biological_process	GO:0070266	necroptotic process
+biological_process	GO:0070423	nucleotide-binding oligomerization domain containing signaling pathway
+biological_process	GO:0070814	hydrogen sulfide biosynthetic process
+biological_process	GO:0070868	heterochromatin organization involved in chromatin silencing
+biological_process	GO:0070911	global genome nucleotide-excision repair
+biological_process	GO:0070987	error-free translesion synthesis
+biological_process	GO:0071169	establishment of protein localization to chromatin
+biological_process	GO:0071456	cellular response to hypoxia
+biological_process	GO:0071555	cell wall organization
+biological_process	GO:0071709	membrane assembly
+biological_process	GO:0072520	seminiferous tubule development
+biological_process	GO:0075733	intracellular transport of virus
+biological_process	GO:0090090	negative regulation of canonical Wnt signaling pathway
+biological_process	GO:0090263	positive regulation of canonical Wnt signaling pathway
+biological_process	GO:0090286	cytoskeletal anchoring at nuclear membrane
+biological_process	GO:0097009	energy homeostasis
+biological_process	GO:0097190	apoptotic signaling pathway
+biological_process	GO:0097300	programmed necrotic cell death
+biological_process	GO:0098792	xenophagy
+biological_process	GO:1901214	regulation of neuron death
+biological_process	GO:1902255	positive regulation of intrinsic apoptotic signaling pathway by p53 class mediator
+biological_process	GO:1902527	positive regulation of protein monoubiquitination
+biological_process	GO:1902975	mitotic DNA replication initiation
+biological_process	GO:2000242	negative regulation of reproductive process
+cellular_component	GO:0000015	phosphopyruvate hydratase complex
+cellular_component	GO:0000333	telomerase catalytic core complex
+cellular_component	GO:0000775	chromosome, centromeric region
+cellular_component	GO:0000784	nuclear chromosome, telomeric region
+cellular_component	GO:0000786	nucleosome
+cellular_component	GO:0000932	P-body
+cellular_component	GO:0005576	extracellular region
+cellular_component	GO:0005615	extracellular space
+cellular_component	GO:0005622	intracellular
+cellular_component	GO:0005623	cell
+cellular_component	GO:0005634	nucleus
+cellular_component	GO:0005654	nucleoplasm
+cellular_component	GO:0005694	chromosome
+cellular_component	GO:0005704	polytene chromosome band
+cellular_component	GO:0005730	nucleolus
+cellular_component	GO:0005737	cytoplasm
+cellular_component	GO:0005739	mitochondrion
+cellular_component	GO:0005765	lysosomal membrane
+cellular_component	GO:0005783	endoplasmic reticulum
+cellular_component	GO:0005786	signal recognition particle, endoplasmic reticulum targeting
+cellular_component	GO:0005789	endoplasmic reticulum membrane
+cellular_component	GO:0005794	Golgi apparatus
+cellular_component	GO:0005813	centrosome
+cellular_component	GO:0005829	cytosol
+cellular_component	GO:0005840	ribosome
+cellular_component	GO:0005874	microtubule
+cellular_component	GO:0005875	microtubule associated complex
+cellular_component	GO:0005886	plasma membrane
+cellular_component	GO:0009274	peptidoglycan-based cell wall
+cellular_component	GO:0009279	cell outer membrane
+cellular_component	GO:0009317	acetyl-CoA carboxylase complex
+cellular_component	GO:0009360	DNA polymerase III complex
+cellular_component	GO:0009507	chloroplast
+cellular_component	GO:0009986	cell surface
+cellular_component	GO:0010008	endosome membrane
+cellular_component	GO:0015934	large ribosomal subunit
+cellular_component	GO:0015935	small ribosomal subunit
+cellular_component	GO:0016020	membrane
+cellular_component	GO:0016021	integral component of membrane
+cellular_component	GO:0016459	myosin complex
+cellular_component	GO:0019012	virion
+cellular_component	GO:0019028	viral capsid
+cellular_component	GO:0019867	outer membrane
+cellular_component	GO:0022625	cytosolic large ribosomal subunit
+cellular_component	GO:0022627	cytosolic small ribosomal subunit
+cellular_component	GO:0030015	CCR4-NOT core complex
+cellular_component	GO:0030288	outer membrane-bounded periplasmic space
+cellular_component	GO:0030666	endocytic vesicle membrane
+cellular_component	GO:0032040	small-subunit processome
+cellular_component	GO:0033644	host cell membrane
+cellular_component	GO:0034993	LINC complex
+cellular_component	GO:0042597	periplasmic space
+cellular_component	GO:0043005	neuron projection
+cellular_component	GO:0043025	neuronal cell body
+cellular_component	GO:0043190	ATP-binding cassette (ABC) transporter complex
+cellular_component	GO:0043209	myelin sheath
+cellular_component	GO:0043234	protein complex
+cellular_component	GO:0043596	nuclear replication fork
+cellular_component	GO:0045202	synapse
+cellular_component	GO:0045261	proton-transporting ATP synthase complex, catalytic core F(1)
+cellular_component	GO:0045263	proton-transporting ATP synthase complex, coupling factor F(o)
+cellular_component	GO:0070062	extracellular exosome
+cellular_component	GO:0072562	blood microparticle
+molecular_function	GO:0000036	ACP phosphopantetheine attachment site binding involved in fatty acid biosynthetic process
+molecular_function	GO:0000049	tRNA binding
+molecular_function	GO:0000146	microfilament motor activity
+molecular_function	GO:0000150	recombinase activity
+molecular_function	GO:0000155	phosphorelay sensor kinase activity
+molecular_function	GO:0000166	nucleotide binding
+molecular_function	GO:0000175	3'-5'-exoribonuclease activity
+molecular_function	GO:0000287	magnesium ion binding
+molecular_function	GO:0000981	RNA polymerase II transcription factor activity, sequence-specific DNA binding
+molecular_function	GO:0002020	protease binding
+molecular_function	GO:0003676	nucleic acid binding
+molecular_function	GO:0003677	DNA binding
+molecular_function	GO:0003682	chromatin binding
+molecular_function	GO:0003690	double-stranded DNA binding
+molecular_function	GO:0003697	single-stranded DNA binding
+molecular_function	GO:0003700	transcription factor activity, sequence-specific DNA binding
+molecular_function	GO:0003721	telomerase RNA reverse transcriptase activity
+molecular_function	GO:0003723	RNA binding
+molecular_function	GO:0003729	mRNA binding
+molecular_function	GO:0003735	structural constituent of ribosome
+molecular_function	GO:0003743	translation initiation factor activity
+molecular_function	GO:0003746	translation elongation factor activity
+molecular_function	GO:0003755	peptidyl-prolyl cis-trans isomerase activity
+molecular_function	GO:0003774	motor activity
+molecular_function	GO:0003824	catalytic activity
+molecular_function	GO:0003849	3-deoxy-7-phosphoheptulonate synthase activity
+molecular_function	GO:0003859	3-hydroxybutyryl-CoA dehydratase activity
+molecular_function	GO:0003872	6-phosphofructokinase activity
+molecular_function	GO:0003887	DNA-directed DNA polymerase activity
+molecular_function	GO:0003896	DNA primase activity
+molecular_function	GO:0003899	DNA-directed 5'-3' RNA polymerase activity
+molecular_function	GO:0003910	DNA ligase (ATP) activity
+molecular_function	GO:0003918	DNA topoisomerase type II (ATP-hydrolyzing) activity
+molecular_function	GO:0003924	GTPase activity
+molecular_function	GO:0003942	N-acetyl-gamma-glutamyl-phosphate reductase activity
+molecular_function	GO:0003968	RNA-directed 5'-3' RNA polymerase activity
+molecular_function	GO:0003989	acetyl-CoA carboxylase activity
+molecular_function	GO:0003994	aconitate hydratase activity
+molecular_function	GO:0004013	adenosylhomocysteinase activity
+molecular_function	GO:0004020	adenylylsulfate kinase activity
+molecular_function	GO:0004022	alcohol dehydrogenase (NAD) activity
+molecular_function	GO:0004067	asparaginase activity
+molecular_function	GO:0004073	aspartate-semialdehyde dehydrogenase activity
+molecular_function	GO:0004106	chorismate mutase activity
+molecular_function	GO:0004108	citrate (Si)-synthase activity
+molecular_function	GO:0004155	6,7-dihydropteridine reductase activity
+molecular_function	GO:0004176	ATP-dependent peptidase activity
+molecular_function	GO:0004197	cysteine-type endopeptidase activity
+molecular_function	GO:0004198	calcium-dependent cysteine-type endopeptidase activity
+molecular_function	GO:0004222	metalloendopeptidase activity
+molecular_function	GO:0004252	serine-type endopeptidase activity
+molecular_function	GO:0004332	fructose-bisphosphate aldolase activity
+molecular_function	GO:0004386	helicase activity
+molecular_function	GO:0004450	isocitrate dehydrogenase (NADP+) activity
+molecular_function	GO:0004455	ketol-acid reductoisomerase activity
+molecular_function	GO:0004456	phosphogluconate dehydratase activity
+molecular_function	GO:0004491	methylmalonate-semialdehyde dehydrogenase (acylating) activity
+molecular_function	GO:0004514	nicotinate-nucleotide diphosphorylase (carboxylating) activity
+molecular_function	GO:0004518	nuclease activity
+molecular_function	GO:0004519	endonuclease activity
+molecular_function	GO:0004527	exonuclease activity
+molecular_function	GO:0004531	deoxyribonuclease II activity
+molecular_function	GO:0004550	nucleoside diphosphate kinase activity
+molecular_function	GO:0004553	hydrolase activity, hydrolyzing O-glycosyl compounds
+molecular_function	GO:0004555	alpha,alpha-trehalase activity
+molecular_function	GO:0004590	orotidine-5'-phosphate decarboxylase activity
+molecular_function	GO:0004615	phosphomannomutase activity
+molecular_function	GO:0004622	lysophospholipase activity
+molecular_function	GO:0004634	phosphopyruvate hydratase activity
+molecular_function	GO:0004654	polyribonucleotide nucleotidyltransferase activity
+molecular_function	GO:0004672	protein kinase activity
+molecular_function	GO:0004674	protein serine/threonine kinase activity
+molecular_function	GO:0004691	cAMP-dependent protein kinase activity
+molecular_function	GO:0004697	protein kinase C activity
+molecular_function	GO:0004709	MAP kinase kinase kinase activity
+molecular_function	GO:0004714	transmembrane receptor protein tyrosine kinase activity
+molecular_function	GO:0004739	pyruvate dehydrogenase (acetyl-transferring) activity
+molecular_function	GO:0004743	pyruvate kinase activity
+molecular_function	GO:0004748	ribonucleoside-diphosphate reductase activity, thioredoxin disulfide as acceptor
+molecular_function	GO:0004775	succinate-CoA ligase (ADP-forming) activity
+molecular_function	GO:0004784	superoxide dismutase activity
+molecular_function	GO:0004842	ubiquitin-protein transferase activity
+molecular_function	GO:0004871	signal transducer activity
+molecular_function	GO:0004872	receptor activity
+molecular_function	GO:0005198	structural molecule activity
+molecular_function	GO:0005200	structural constituent of cytoskeleton
+molecular_function	GO:0005215	transporter activity
+molecular_function	GO:0005504	fatty acid binding
+molecular_function	GO:0005509	calcium ion binding
+molecular_function	GO:0005524	ATP binding
+molecular_function	GO:0005525	GTP binding
+molecular_function	GO:0008026	ATP-dependent helicase activity
+molecular_function	GO:0008094	DNA-dependent ATPase activity
+molecular_function	GO:0008097	5S rRNA binding
+molecular_function	GO:0008144	drug binding
+molecular_function	GO:0008168	methyltransferase activity
+molecular_function	GO:0008234	cysteine-type peptidase activity
+molecular_function	GO:0008236	serine-type peptidase activity
+molecular_function	GO:0008239	dipeptidyl-peptidase activity
+molecular_function	GO:0008270	zinc ion binding
+molecular_function	GO:0008271	secondary active sulfate transmembrane transporter activity
+molecular_function	GO:0008289	lipid binding
+molecular_function	GO:0008310	single-stranded DNA 3'-5' exodeoxyribonuclease activity
+molecular_function	GO:0008312	7S RNA binding
+molecular_function	GO:0008408	3'-5' exonuclease activity
+molecular_function	GO:0008565	protein transporter activity
+molecular_function	GO:0008686	3,4-dihydroxy-2-butanone-4-phosphate synthase activity
+molecular_function	GO:0008715	CDP-diacylglycerol diphosphatase activity
+molecular_function	GO:0008774	acetaldehyde dehydrogenase (acetylating) activity
+molecular_function	GO:0008833	deoxyribonuclease IV (phage-T4-induced) activity
+molecular_function	GO:0008863	formate dehydrogenase (NAD+) activity
+molecular_function	GO:0008867	galactarate dehydratase activity
+molecular_function	GO:0008881	glutamate racemase activity
+molecular_function	GO:0008966	phosphoglucosamine mutase activity
+molecular_function	GO:0009055	electron carrier activity
+molecular_function	GO:0009982	pseudouridine synthase activity
+molecular_function	GO:0015035	protein disulfide oxidoreductase activity
+molecular_function	GO:0015450	P-P-bond-hydrolysis-driven protein transmembrane transporter activity
+molecular_function	GO:0015643	toxic substance binding
+molecular_function	GO:0016301	kinase activity
+molecular_function	GO:0016491	oxidoreductase activity
+molecular_function	GO:0016503	pheromone receptor activity
+molecular_function	GO:0016597	amino acid binding
+molecular_function	GO:0016614	oxidoreductase activity, acting on CH-OH group of donors
+molecular_function	GO:0016620	oxidoreductase activity, acting on the aldehyde or oxo group of donors, NAD or NADP as acceptor
+molecular_function	GO:0016636	oxidoreductase activity, acting on the CH-CH group of donors, iron-sulfur protein as acceptor
+molecular_function	GO:0016730	oxidoreductase activity, acting on iron-sulfur proteins as donors
+molecular_function	GO:0016740	transferase activity
+molecular_function	GO:0016758	transferase activity, transferring hexosyl groups
+molecular_function	GO:0016763	transferase activity, transferring pentosyl groups
+molecular_function	GO:0016787	hydrolase activity
+molecular_function	GO:0016788	hydrolase activity, acting on ester bonds
+molecular_function	GO:0016818	hydrolase activity, acting on acid anhydrides, in phosphorus-containing anhydrides
+molecular_function	GO:0016829	lyase activity
+molecular_function	GO:0016846	carbon-sulfur lyase activity
+molecular_function	GO:0016853	isomerase activity
+molecular_function	GO:0016874	ligase activity
+molecular_function	GO:0016887	ATPase activity
+molecular_function	GO:0016987	sigma factor activity
+molecular_function	GO:0017111	nucleoside-triphosphatase activity
+molecular_function	GO:0017168	5-oxoprolinase (ATP-hydrolyzing) activity
+molecular_function	GO:0018468	alcohol dehydrogenase (acceptor) activity
+molecular_function	GO:0018478	malonate-semialdehyde dehydrogenase (acetylating) activity
+molecular_function	GO:0019239	deaminase activity
+molecular_function	GO:0019825	oxygen binding
+molecular_function	GO:0019829	cation-transporting ATPase activity
+molecular_function	GO:0019843	rRNA binding
+molecular_function	GO:0020037	heme binding
+molecular_function	GO:0030145	manganese ion binding
+molecular_function	GO:0030151	molybdenum ion binding
+molecular_function	GO:0030170	pyridoxal phosphate binding
+molecular_function	GO:0030246	carbohydrate binding
+molecular_function	GO:0030247	polysaccharide binding
+molecular_function	GO:0030955	potassium ion binding
+molecular_function	GO:0030976	thiamine pyrophosphate binding
+molecular_function	GO:0031177	phosphopantetheine binding
+molecular_function	GO:0031386	protein tag
+molecular_function	GO:0032549	ribonucleoside binding
+molecular_function	GO:0032947	protein complex scaffold
+molecular_function	GO:0033897	ribonuclease T2 activity
+molecular_function	GO:0042162	telomeric DNA binding
+molecular_function	GO:0042626	ATPase activity, coupled to transmembrane movement of substances
+molecular_function	GO:0043531	ADP binding
+molecular_function	GO:0043565	sequence-specific DNA binding
+molecular_function	GO:0043801	hexulose-6-phosphate synthase activity
+molecular_function	GO:0043818	precorrin-3B synthase activity
+molecular_function	GO:0046872	metal ion binding
+molecular_function	GO:0046933	proton-transporting ATP synthase activity, rotational mechanism
+molecular_function	GO:0046961	proton-transporting ATPase activity, rotational mechanism
+molecular_function	GO:0047456	2-methylisocitrate dehydratase activity
+molecular_function	GO:0047462	phenylalanine racemase (ATP-hydrolyzing) activity
+molecular_function	GO:0048029	monosaccharide binding
+molecular_function	GO:0050157	ornithine racemase activity
+molecular_function	GO:0050661	NADP binding
+molecular_function	GO:0051287	NAD binding
+molecular_function	GO:0051536	iron-sulfur cluster binding
+molecular_function	GO:0051539	4 iron, 4 sulfur cluster binding
+molecular_function	GO:0070008	serine-type exopeptidase activity
+molecular_function	GO:0070034	telomerase RNA binding
+molecular_function	GO:0070180	large ribosomal subunit rRNA binding
+molecular_function	GO:0080019	fatty-acyl-CoA reductase (alcohol-forming) activity
